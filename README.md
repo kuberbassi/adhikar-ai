@@ -85,26 +85,24 @@ Whether you are an ordinary consumer facing an unfair trade practice, a tenant f
 
 ### Local Setup
 
-1. **Clone the Repository**
+1. **Clone & Install All Dependencies**
    ```bash
    git clone https://github.com/kuberbassi/adhikar-ai.git
    cd adhikar-ai
+   npm install
+   npm install --prefix server
+   npm install --prefix client
    ```
 
-2. **Backend Setup**
-   ```bash
-   cd server
-   npm install
-   # Create .env with:
-   # PORT=5000
-   # GROQ_API_KEY=your_groq_api_key
-   npm start
+2. **Environment (Optional)**
+   Create `server/.env`:
+   ```env
+   PORT=5000
+   GROQ_API_KEY=your_groq_api_key
    ```
 
-3. **Frontend Setup**
+3. **Run Frontend + Backend Together**
    ```bash
-   cd ../client
-   npm install
    npm run dev
    ```
 
