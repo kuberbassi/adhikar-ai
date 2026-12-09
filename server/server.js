@@ -136,7 +136,7 @@ app.use('/api/draft', draftRoute);
 app.use('/api/ip-advisor', ipAdvisorRoute);
 
 // ─── Audit Trail Endpoint ───
-app.get('/api/audit/:caseId', async (req, res) => {
+app.get('/api/audit/:caseId', require('./services/auditAuth'), async (req, res) => {
     try {
         const { caseId } = req.params;
         if (!caseId || caseId.length < 8) {

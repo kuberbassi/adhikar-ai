@@ -74,7 +74,7 @@ const PrivacyPolicyPage = () => (
                 <ul className="list-disc list-inside space-y-2 ml-2">
                     <li>All data transmission is encrypted using <strong>HTTPS/TLS</strong>.</li>
                     <li>Case records are stored in Firebase with <strong>encryption at rest</strong>.</li>
-                    <li>Stored case and draft records can contain personal details; the API audit route currently returns stored records by case ID.</li>
+                    <li>Stored case and draft records can contain personal details. The audit API requires an operator-configured bearer token and is disabled if no token is configured.</li>
                     <li>Evidence file contents are processed in the browser; file names and types are included in analysis and draft requests.</li>
                     <li>API keys and credentials are stored as <strong>environment variables</strong> and are never exposed to the client.</li>
                 </ul>

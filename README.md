@@ -39,7 +39,7 @@ The searchable database is **not** used as a retrieval system that supplies each
 - When Firebase Realtime Database is configured, the server attempts to store case details, analysis, IP and user-agent information; draft updates can include the draft and provided name, email and phone. Without Firebase, its persistence adapter returns without saving. Request logs can also include IP and user-agent data.
 - Evidence file contents are read in the browser. The analysis and drafting requests send the file name and type, not the file contents. The PDF may embed supported image evidence; other document formats are referenced for separate attachment, not merged into the PDF.
 - PDF generation happens in the browser, but that does not make the preceding analysis or drafting requests local or private by itself. Review the deployment's configuration and provider policies before submitting sensitive information.
-- The `/api/audit/:caseId` endpoint returns a stored case record and the current implementation has no authentication check on that route. Deployments should address access control before relying on it for sensitive information.
+- The `/api/audit/:caseId` endpoint is disabled unless the server has an `AUDIT_ACCESS_TOKEN` configured. An operator must send it as a bearer token to retrieve a record; never include this secret in client-side code. Restrict who can access and operate the deployment and review Firebase rules and logging separately.
 
 ## Development
 
@@ -65,7 +65,7 @@ Configure `server/.env` using `server/.env.example`; do not commit credentials. 
 | `server/services/firebase.js` | Optional persistence and reference cache |
 | `client/src/components/Dashboard.jsx` | Draft editing and client-side PDF generation |
 
-The root and server `npm test` scripts are placeholders; they do not currently run an automated test suite.
+Run `npm test --prefix server` for the audit access-control tests. The root `npm test` script remains a placeholder.
 
 [AGPL-3.0-only](LICENSE) · [Kuber Bassi](https://kuberbassi.com/)
 

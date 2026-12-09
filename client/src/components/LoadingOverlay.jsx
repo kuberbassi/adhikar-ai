@@ -14,33 +14,19 @@ const LoadingOverlay = ({ onComplete }) => {
     const [progress, setProgress] = useState(0);
 
     useEffect(() => {
-        const stepDuration = 1200;
+        const target = ((currentStep + 1) / steps.length) * 100;
         const progressInterval = setInterval(() => {
-            setProgress(prev => {
-                const target = ((currentStep + 1) / steps.length) * 100;
-                if (prev < target) return Math.min(prev + 1.5, target);
-                return prev;
-            });
+            setProgress(prev => Math.min(prev + 1.5, target));
         }, 30);
-
-        const stepInterval = setInterval(() => {
-            setCurrentStep(prev => {
-                if (prev >= steps.length - 1) {
-                    clearInterval(stepInterval);
-                    clearInterval(progressInterval);
-                    setProgress(100);
-                    setTimeout(onComplete, 600);
-                    return prev;
-                }
-                return prev + 1;
-            });
-        }, stepDuration);
-
+        const stepTimeout = setTimeout(() => {
+            if (currentStep < steps.length - 1) setCurrentStep(currentStep + 1);
+            else onComplete();
+        }, currentStep === steps.length - 1 ? 1800 : 1200);
         return () => {
-            clearInterval(stepInterval);
             clearInterval(progressInterval);
+            clearTimeout(stepTimeout);
         };
-    }, []);
+    }, [currentStep, onComplete]);
 
     return (
         <div className="fixed inset-0 z-[100] flex items-center justify-center" style={{ background: 'rgba(247, 244, 239, 0.95)', backdropFilter: 'blur(8px)' }}>

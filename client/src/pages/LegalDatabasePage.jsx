@@ -1,6 +1,6 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { Search, BookOpen, Scale, ChevronDown, ExternalLink } from 'lucide-react';
-import legalDatabaseSeed, { categories as seedCategories, totalSections as seedTotalSections, totalActs as seedTotalActs } from '../data/legalDatabase';
+import legalDatabaseSeed from '../data/legalDatabase';
 import axios from 'axios';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
@@ -9,8 +9,6 @@ const LegalDatabasePage = () => {
     const [search, setSearch] = useState('');
     const [selectedCategory, setSelectedCategory] = useState('All');
     const [laws, setLaws] = useState(legalDatabaseSeed);
-    const [dataSource, setDataSource] = useState('seed');
-    const [loading, setLoading] = useState(true);
 
     // Fetch laws from API on mount (fallback to seed data)
     useEffect(() => {
@@ -19,12 +17,9 @@ const LegalDatabasePage = () => {
                 const res = await axios.get(`${API_URL}/api/laws`);
                 if (res.data?.data && Array.isArray(res.data.data) && res.data.data.length > 0) {
                     setLaws(res.data.data);
-                    setDataSource(res.data.source || 'api');
                 }
             } catch {
                 // Silently fall back to seed data (already set as default)
-            } finally {
-                setLoading(false);
             }
         };
         fetchLaws();
@@ -51,7 +46,7 @@ const LegalDatabasePage = () => {
                 )
             );
         });
-    }, [search, selectedCategory]);
+    }, [laws, search, selectedCategory]);
 
     const filteredSections = filtered.reduce((sum, act) => sum + act.sections.length, 0);
 

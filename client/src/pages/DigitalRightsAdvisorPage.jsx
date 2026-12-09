@@ -119,7 +119,6 @@ const DigitalRightsAdvisorPage = () => {
     const [result, setResult] = useState(null);
     const [error, setError] = useState('');
     const [copiedNotice, setCopiedNotice] = useState(false);
-    const [copiedSummary, setCopiedSummary] = useState(false);
     const [showCheatSheet, setShowCheatSheet] = useState(false);
 
     const handleAnalyze = async (textToAnalyze = query, domainToUse = selectedDomain) => {

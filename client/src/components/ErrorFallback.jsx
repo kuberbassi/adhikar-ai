@@ -1,7 +1,7 @@
 import React from 'react';
 import { AlertTriangle, RefreshCw } from 'lucide-react';
 
-const ErrorFallback = ({ error, resetErrorBoundary }) => {
+const ErrorFallback = ({ error }) => {
     return (
         <div className="min-h-screen bg-[var(--color-bg-paper)] flex items-center justify-center p-6 font-body">
             <div className="paper-card max-w-lg w-full text-center py-12 px-8">

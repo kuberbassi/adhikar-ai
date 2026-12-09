@@ -15,7 +15,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
 
   const API_URL = import.meta.env.VITE_API_URL || '';
 
-  const generateDraft = async () => {
+  const generateDraft = React.useCallback(async () => {
     setLoadingDraft(true);
     try {
       const response = await fetch(`${API_URL}/api/draft`, {
@@ -38,11 +38,11 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
     } finally {
       setLoadingDraft(false);
     }
-  };
+  }, [API_URL, userDetails, analysis, caseDetails, caseId, evidenceFile]);
 
   React.useEffect(() => {
-    if (!draftLoaded) generateDraft();
-  }, []);
+    if (!draftLoaded) void generateDraft();
+  }, [draftLoaded, generateDraft]);
 
   /* ═══════════════════════════════════════════
      PROFESSIONAL LEGAL NOTICE PDF GENERATOR
@@ -55,7 +55,6 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
     const marginR = 22;
     const contentW = pageW - marginL - marginR;
     let y = 0;
-    let pageNum = 1;
 
     const drawPageBorder = () => {
       doc.setDrawColor(139, 105, 20);
@@ -66,16 +65,8 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
       doc.rect(14, 12, pageW - 28, pageH - 24);
     };
 
-    const drawPageNumber = () => {
-      doc.setFont('times', 'normal');
-      doc.setFontSize(8);
-      doc.setTextColor(150, 130, 100);
-      doc.text(`Page ${pageNum}`, pageW / 2, pageH - 14, { align: 'center' });
-    };
-
     const addNewPage = () => {
       doc.addPage();
-      pageNum++;
       y = 22;
       drawPageBorder();
       // Reset text style for body content
@@ -251,7 +242,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
       // Check if line is a section heading
       const isHeading = /^(TO:|FROM:|SUBJECT:|BACKGROUND|GRIEVANCE|LEGAL BASIS|DEMAND|CONSEQUENCE|CC:|SIGNATURE|RE:|NOTICE|DISCLAIMER|PRAYER|RELIEF|FACTS|STATEMENT)/i.test(trimmed)
         || (trimmed === trimmed.toUpperCase() && trimmed.length > 3 && trimmed.length < 60 && !/^\d/.test(trimmed))
-        || (/^[A-Z][A-Za-z\s\/]+:$/.test(trimmed) && trimmed.length < 40);
+        || (/^[A-Z][A-Za-z\s/]+:$/.test(trimmed) && trimmed.length < 40);
 
       // Check if numbered paragraph (1. BACKGROUND or 1. Some text)
       const numberedMatch = trimmed.match(/^(\d+)\.\s+(.+)/);
@@ -278,7 +269,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
         doc.text(`${numberedMatch[1]}.`, marginL, y);
         doc.setFont('times', 'normal');
         const bodyLines = doc.splitTextToSize(numberedMatch[2], contentW - 12);
-        bodyLines.forEach((line, idx) => {
+        bodyLines.forEach(line => {
           checkPageBreak();
           doc.text(line, marginL + 10, y);
           y += 5.5;

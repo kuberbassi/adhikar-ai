@@ -38,10 +38,10 @@ function App() {
     setShowLoading(true);
   };
 
-  const handleLoadingComplete = () => {
+  const handleLoadingComplete = React.useCallback(() => {
     setShowLoading(false);
     navigate('/dashboard');
-  };
+  }, [navigate]);
 
   const goHome = () => {
     navigate('/');
