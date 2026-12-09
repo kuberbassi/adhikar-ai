@@ -528,7 +528,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
                 <span className="text-sm font-semibold text-[var(--color-ink)] font-ui">{analysis.section}</span>
               </div>
               <div className="flex items-center justify-between py-2 border-b border-[var(--color-border-light)]">
-                <span className="text-sm text-[var(--color-ink-muted)] font-ui">Confidence</span>
+                <span className="text-sm text-[var(--color-ink-muted)] font-ui">Uncalibrated score</span>
                 <div className="flex items-center gap-2">
                   <div className="w-20 h-2 bg-[var(--color-parchment)] rounded-full overflow-hidden">
                     <div className="h-full bg-[var(--color-accent)] rounded-full transition-all duration-500" style={{ width: `${(analysis.confidence || 0) * 100}%` }} />
@@ -536,6 +536,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
                   <span className="text-sm font-semibold text-[var(--color-ink)] font-ui">{((analysis.confidence || 0) * 100).toFixed(0)}%</span>
                 </div>
               </div>
+              <p className="text-xs text-[var(--color-ink-muted)]">This score is not a verified probability. Check the analysis and citations with a qualified professional.</p>
               <div className="flex items-center justify-between py-2">
                 <span className="text-sm text-[var(--color-ink-muted)] font-ui">Severity</span>
                 <span className={`tag text-xs ${severityColor(analysis.severity)}`}>
@@ -660,8 +661,8 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
           <div className="mt-4 flex items-start gap-2 p-4 rounded-xl bg-[rgba(139,105,20,0.05)] border border-[rgba(139,105,20,0.12)]">
             <Info className="w-4 h-4 text-[var(--color-accent)] flex-shrink-0 mt-0.5" />
             <p className="text-xs text-[var(--color-ink-muted)] font-ui leading-relaxed">
-              This AI-generated draft is for informational purposes only and does not constitute legal advice.
-              Please review with a qualified advocate before use. All case records are stored securely for your protection.
+              This draft may be AI-generated or template-based. It is for informational purposes only and does not constitute legal advice.
+              Please review the facts, citations and draft with a qualified advocate before use.
             </p>
           </div>
         </div>

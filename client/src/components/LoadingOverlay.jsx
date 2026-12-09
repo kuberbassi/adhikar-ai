@@ -3,9 +3,9 @@ import { Scale, Search, FileText, CheckCircle, Shield } from 'lucide-react';
 
 const steps = [
     { icon: <Search className="w-7 h-7" />, title: "Reading your complaint...", subtitle: "Understanding the facts" },
-    { icon: <Scale className="w-7 h-7" />, title: "Identifying violations...", subtitle: "Cross-referencing legal database" },
-    { icon: <FileText className="w-7 h-7" />, title: "Drafting legal notice...", subtitle: "Generating court-ready document" },
-    { icon: <Shield className="w-7 h-7" />, title: "Securing your records...", subtitle: "Saving case for legal protection" },
+    { icon: <Scale className="w-7 h-7" />, title: "Identifying violations...", subtitle: "Preparing the analysis" },
+    { icon: <FileText className="w-7 h-7" />, title: "Drafting legal notice...", subtitle: "Preparing your review screen" },
+    { icon: <Shield className="w-7 h-7" />, title: "Securing your records...", subtitle: "Finalizing the response" },
     { icon: <CheckCircle className="w-7 h-7" />, title: "Ready!", subtitle: "Your case analysis is complete" },
 ];
 

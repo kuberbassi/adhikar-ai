@@ -24,12 +24,12 @@ const PrivacyPolicyPage = () => (
                 <ul className="list-disc list-inside space-y-2 ml-2">
                     <li><strong>Personal Details:</strong> Full name, email address, phone number, and residential address — used to populate legal notice drafts.</li>
                     <li><strong>Case Details:</strong> The complaint or issue you describe, including service/product information, date of incident, opponent details, and desired resolution.</li>
-                    <li><strong>Evidence Files:</strong> Documents, photographs, or images you upload as supporting evidence. These are processed <strong>client-side</strong> (in your browser) and are not uploaded to our servers unless explicitly attached to a case record.</li>
+                    <li><strong>Evidence Files:</strong> Documents, photographs, or images you upload as supporting evidence. File contents are read in your browser. The analysis and draft requests send the file name and type; image evidence may be embedded when you export a PDF.</li>
                 </ul>
 
                 <h3 className="font-display font-bold text-[var(--color-ink)] mt-4 mb-2">b) Information Collected Automatically</h3>
                 <ul className="list-disc list-inside space-y-2 ml-2">
-                    <li><strong>Case Records:</strong> AI-generated analyses, drafts, and reference numbers stored in Firebase for audit trail purposes.</li>
+                    <li><strong>Case Records:</strong> When Firebase is configured, case descriptions, analyses, drafts, reference numbers, IP addresses and user-agent information may be stored.</li>
                     <li><strong>Activity Logs:</strong> Timestamps and actions (e.g., "Case analysed", "Draft generated") for your case history.</li>
                     <li><strong>Technical Data:</strong> Browser type, device information, and anonymised usage patterns to improve service quality.</li>
                 </ul>
@@ -40,9 +40,9 @@ const PrivacyPolicyPage = () => (
                     <Lock className="w-5 h-5 text-[var(--color-accent)]" /> How We Use Your Data
                 </h2>
                 <ul className="list-disc list-inside space-y-2 ml-2">
-                    <li><strong>Case Analysis:</strong> Your complaint details are sent to Groq's AI infrastructure (Llama 3.3 70B) for legal analysis and draft generation. Groq processes this data in accordance with their privacy policy.</li>
+                    <li><strong>Case Analysis:</strong> When Groq is configured and used, complaint details are sent to Groq for analysis; drafting requests can include the personal details needed for the draft. If Groq is unavailable, the server uses predefined rules or a template.</li>
                     <li><strong>Draft Generation:</strong> Your personal details (name, address, phone, email) are included in the AI prompt to generate personalised legal notice drafts.</li>
-                    <li><strong>Case Records:</strong> Analyses, drafts, and redacted user details are stored in Google Firebase for your legal protection and to provide an audit trail.</li>
+                    <li><strong>Case Records:</strong> If Firebase is configured, the server may store case descriptions and analyses, draft text, and provided name, email and phone details.</li>
                     <li><strong>Service Improvement:</strong> Anonymised, aggregated data may be used to improve AI accuracy and service quality. We do <strong>not</strong> use your personal case details for AI model training.</li>
                     <li><strong>We do NOT sell, rent, or trade</strong> your personal data to any third party for marketing purposes.</li>
                 </ul>
@@ -55,10 +55,10 @@ const PrivacyPolicyPage = () => (
                 <p className="mb-3">Your data is shared with the following third-party services solely to provide the Service's functionality:</p>
                 <div className="space-y-3">
                     <div className="paper-card p-4">
-                        <p><strong>Groq Inc.</strong> — Your case description and personal details are sent to Groq's servers for AI processing. Groq operates under a zero data retention policy for API requests.</p>
+                        <p><strong>Groq Inc.</strong> — Your case description and personal details are sent to Groq's servers for AI processing. Provider retention and processing are subject to the applicable Groq terms and settings.</p>
                     </div>
                     <div className="paper-card p-4">
-                        <p><strong>Google Firebase (Firestore)</strong> — Case records, draft content, and redacted user details are stored securely in Firebase's cloud infrastructure with encryption at rest and in transit.</p>
+                        <p><strong>Google Firebase Realtime Database</strong> — If configured, Firebase may store case descriptions, analysis, draft content and provided contact details.</p>
                     </div>
                     <div className="paper-card p-4">
                         <p><strong>Vercel</strong> — Application hosting. Vercel may collect standard web server logs (IP addresses, request timestamps).</p>
@@ -74,8 +74,8 @@ const PrivacyPolicyPage = () => (
                 <ul className="list-disc list-inside space-y-2 ml-2">
                     <li>All data transmission is encrypted using <strong>HTTPS/TLS</strong>.</li>
                     <li>Case records are stored in Firebase with <strong>encryption at rest</strong>.</li>
-                    <li>Personal details in stored records are <strong>partially redacted</strong> (e.g., phone numbers are stored for record-keeping but not displayed publicly).</li>
-                    <li>Evidence files are processed <strong>client-side</strong> in your browser — they are not uploaded to our servers unless attached to a case.</li>
+                    <li>Stored case and draft records can contain personal details; the API audit route currently returns stored records by case ID.</li>
+                    <li>Evidence file contents are processed in the browser; file names and types are included in analysis and draft requests.</li>
                     <li>API keys and credentials are stored as <strong>environment variables</strong> and are never exposed to the client.</li>
                 </ul>
             </section>
@@ -87,7 +87,7 @@ const PrivacyPolicyPage = () => (
                 <p className="mb-3">Case records are stored securely for your legal protection and to maintain an audit trail. Our retention practices are as follows:</p>
                 <ul className="list-disc list-inside space-y-2 ml-2">
                     <li><strong>Case Records:</strong> Retained for as long as needed for legal purposes or until you request deletion.</li>
-                    <li><strong>AI Processing:</strong> Groq does not retain your data after processing the API request.</li>
+                    <li><strong>AI Processing:</strong> Provider retention depends on the applicable Groq terms and deployment settings.</li>
                     <li><strong>Right to Deletion:</strong> You may request complete deletion of all your case data at any time by emailing <a href="mailto:privacy@adhikar.ai" className="text-[var(--color-accent)] hover:underline">privacy@adhikar.ai</a>. We will process deletion requests within 30 days.</li>
                 </ul>
             </section>

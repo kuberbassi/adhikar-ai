@@ -248,6 +248,8 @@ const FileUpload = ({ onAnalysisComplete }) => {
               </div>
             </div>
 
+            <p className="text-xs text-[var(--color-ink-muted)] font-ui mb-5">Your case description is sent to the server and may be sent to Groq for AI analysis. If configured, Firebase may store case information. Evidence file contents stay in your browser; the file name and type are sent with your request. <a href="/privacy" className="underline">Read the privacy policy</a>.</p>
+
             {/* Evidence Upload */}
             <div
               className={`border-2 border-dashed rounded-xl p-6 text-center transition-all cursor-pointer

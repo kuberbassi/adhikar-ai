@@ -207,8 +207,7 @@ const DigitalRightsAdvisorPage = () => {
                     Check Any Copyright, Game, or Digital Media Case
                 </h1>
                 <p className="text-[var(--color-ink-muted)] text-base md:text-lg font-body leading-relaxed">
-                    Ask in plain words — Adhikar.ai matches your scenario against Indian & International IP law,
-                    identifies required licenses, flags legal risks, and drafts ready-to-use demand notices.
+                    Ask in plain words — Adhikar.ai suggests possible licensing issues and legal risks and can prepare a draft notice. Results can be wrong; consult a qualified professional before acting.
                 </p>
 
                 {/* Quick Toggle Cheat Sheet */}
@@ -306,7 +305,7 @@ const DigitalRightsAdvisorPage = () => {
                 {/* Submit Action */}
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-[var(--color-border-light)]">
                     <span className="text-xs text-[var(--color-ink-muted)] font-ui">
-                        ⚖ Free legal scenario evaluation citing 500+ Indian laws.
+                        ⚖ AI or rule-based information for review with a qualified professional.
                     </span>
                     <button
                         onClick={() => handleAnalyze()}

@@ -1,20 +1,21 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { totalActs, totalSections } from '../data/legalDatabase';
 import {
   ArrowRight, BookOpen, Check, CheckCircle2, Clock3, FileText,
   Landmark, LockKeyhole, Scale, ShieldCheck, Sparkles, Gamepad2
 } from 'lucide-react';
 
 const capabilities = [
-  { icon: <Scale className="w-5 h-5" aria-hidden="true" />, title: 'Law-aware analysis', desc: 'Maps your situation to relevant Indian acts and specific provisions.', link: '/legal-database' },
+  { icon: <Scale className="w-5 h-5" aria-hidden="true" />, title: 'Law-aware analysis', desc: 'Suggests a possible legal issue and provisions for your review.', link: '/legal-database' },
   { icon: <FileText className="w-5 h-5" aria-hidden="true" />, title: 'Professional drafting', desc: 'Creates a structured legal notice you can review, edit, and export.', link: '/how-it-works' },
   { icon: <Gamepad2 className="w-5 h-5" aria-hidden="true" />, title: 'IP, Gaming & Digital Rights', desc: 'Check copyright, game asset licensing, music sync, fair dealing, and creator contracts.', link: '/digital-rights' },
-  { icon: <LockKeyhole className="w-5 h-5" aria-hidden="true" />, title: 'Evidence-ready record', desc: 'Keeps case details and supporting documents together with a case ID.', link: '/how-it-works' },
+  { icon: <LockKeyhole className="w-5 h-5" aria-hidden="true" />, title: 'Evidence-ready record', desc: 'Add an evidence reference and review the draft before export.', link: '/how-it-works' },
 ];
 
 const steps = [
   ['01', 'Tell us what happened', 'Write naturally—no legal terminology required.'],
-  ['02', 'Review the legal analysis', 'See the applicable law, section, severity, and next steps.'],
+  ['02', 'Review the legal analysis', 'Review suggested laws, sections, and next steps with a professional.'],
   ['03', 'Download your notice', 'Edit the draft and export a professionally formatted PDF.'],
 ];
 
@@ -27,11 +28,11 @@ const Hero = ({ onStart }) => (
         <div className="eyebrow-pill animate-fade-in-up"><Sparkles className="w-3.5 h-3.5" /> Legal clarity, powered by AI</div>
         <h1 className="hero-title animate-fade-in-up delay-100">Understand your rights.<span>Act with confidence.</span></h1>
         <p className="hero-lede animate-fade-in-up delay-200">
-          Describe your issue in everyday language. Adhikar.ai finds the relevant Indian law and helps you prepare a clear, professional legal notice.
+          Describe your issue in everyday language. Explore possible legal provisions and prepare a draft for professional review.
         </p>
         <div className="hero-actions animate-fade-in-up delay-300">
           <button onClick={onStart} className="btn-primary btn-large group">Analyze my case <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" /></button>
-          <Link to="/legal-database" className="btn-quiet"><BookOpen className="w-4 h-4" /> Explore 51 acts</Link>
+          <Link to="/legal-database" className="btn-quiet"><BookOpen className="w-4 h-4" /> Explore the legal reference</Link>
         </div>
         <div className="hero-assurance animate-fade-in-up delay-400">
           <span><Check className="w-4 h-4" /> Free to start</span>
@@ -50,7 +51,7 @@ const Hero = ({ onStart }) => (
           <div className="case-match">
             <div className="match-icon"><Landmark className="w-5 h-5" /></div>
             <div className="min-w-0"><p className="micro-label">Relevant legal route</p><h3>Consumer protection & contract law</h3><p>Potential deficiency in service and breach of agreed terms.</p></div>
-            <span className="confidence-pill">High match</span>
+            <span className="confidence-pill">Example</span>
           </div>
           <div className="case-progress">
             <div className="progress-heading"><span>Notice preparation</span><span>3 of 3</span></div>
@@ -58,14 +59,14 @@ const Hero = ({ onStart }) => (
           </div>
           <div className="case-ready"><CheckCircle2 className="w-5 h-5" /><div><strong>Draft ready to review</strong><span>Includes legal basis, demand, and response deadline</span></div></div>
         </div>
-        <div className="floating-trust"><ShieldCheck className="w-5 h-5" /><div><strong>Verified references</strong><span>Curated legal database</span></div></div>
+        <div className="floating-trust"><ShieldCheck className="w-5 h-5" /><div><strong>Curated references</strong><span>Curated legal database</span></div></div>
       </div>
     </section>
 
     <section className="trust-strip" aria-label="Platform statistics">
-      <div><strong>55</strong><span>Indian acts covered</span></div>
-      <div><strong>420+</strong><span>Key provisions indexed</span></div>
-      <div><strong>&lt;10 sec</strong><span>Typical analysis time</span></div>
+      <div><strong>{totalActs}</strong><span>Reference entries</span></div>
+      <div><strong>{totalSections}</strong><span>Reference sections</span></div>
+      <div><strong>Review</strong><span>Before taking action</span></div>
       <div><strong>₹0</strong><span>To analyze your case</span></div>
     </section>
 
@@ -91,7 +92,7 @@ const Hero = ({ onStart }) => (
       <div className="process-intro">
         <span className="micro-label">Simple by design</span>
         <h2>Three steps. One clear path forward.</h2>
-        <p>You stay in control at every stage. Review the analysis and edit the notice before using it.</p>
+        <p>Analysis uses AI when available and server-side keyword rules as a fallback. Both can be wrong; review the result with a qualified legal professional.</p>
         <div className="process-note"><Clock3 className="w-5 h-5" /><span><strong>Built for speed</strong>Most cases take only a few minutes from description to draft.</span></div>
       </div>
       <div className="process-steps">

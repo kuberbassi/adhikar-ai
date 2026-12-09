@@ -30,22 +30,22 @@ const SolutionsPage = () => (
                 },
                 {
                     icon: <FileText className="w-7 h-7 text-[var(--color-amber)]" />,
-                    title: "Court-Ready Legal Notice Drafting",
-                    desc: "Generate professionally formatted legal notices ready for dispatch. Each draft follows established Indian legal notice conventions and formats.",
+                    title: "Legal Notice Drafting",
+                    desc: "Prepare an editable notice draft and have a qualified professional review it before use.",
                     link: "/upload",
                     btnText: "Draft Notice"
                 },
                 {
                     icon: <Database className="w-7 h-7 text-[var(--color-blue)]" />,
                     title: "Comprehensive Legal Database",
-                    desc: "Access a verified database of 55+ Indian acts and 420+ key sections — including constitutional law, copyright, consumer protection, and cyber regulations.",
+                    desc: "Search curated summaries across constitutional law, copyright, consumer protection, and other areas. Verify provisions against authoritative sources.",
                     link: "/legal-database",
-                    btnText: "Browse 55+ Acts"
+                    btnText: "Browse the Reference"
                 },
                 {
                     icon: <Shield className="w-7 h-7 text-[var(--color-green)]" />,
                     title: "Evidence Vault & Case Records",
-                    desc: "Attach receipts, agreements, and screenshots. Every analysis is saved securely with a unique case ID, creating a verified legal audit trail.",
+                    desc: "Add an evidence reference and include supported images when exporting a PDF. Server persistence depends on configuration.",
                     link: "/upload",
                     btnText: "Start a Claim"
                 },
