@@ -67,4 +67,7 @@ Configure `server/.env` using `server/.env.example`; do not commit credentials. 
 
 The root and server `npm test` scripts are placeholders; they do not currently run an automated test suite.
 
-[MIT License](LICENSE) · [Kuber Bassi](https://kuberbassi.com/)
+[AGPL-3.0-only](LICENSE) · [Kuber Bassi](https://kuberbassi.com/)
+
+
+Copyright © 2026 Adhikar.ai. Original project source code is licensed under the [GNU Affero General Public License v3.0 only](LICENSE). Third-party components and assets retain their own licenses and notices.
