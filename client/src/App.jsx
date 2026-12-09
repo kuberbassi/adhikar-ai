@@ -232,7 +232,7 @@ function App() {
 
           <div className="border-t border-[var(--color-border)] pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-[var(--color-ink-faint)] text-sm font-ui">
-              © {new Date().getFullYear() <= 2026 ? '2026' : `2026-${String(new Date().getFullYear()).slice(-2)}`} Adhikar.ai — Making justice accessible to every citizen.
+              © {new Date().getFullYear() <= 2026 ? '2026' : `2026-${String(new Date().getFullYear()).slice(-2)}`} <a href="https://kuberbassi.com" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "none" }}>Kuber Bassi</a>
             </p>
             <p className="text-[var(--color-ink-faint)] text-xs font-ui">
               ⚖ This is an AI drafting tool, not a substitute for professional legal advice.
