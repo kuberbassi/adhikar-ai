@@ -12,7 +12,7 @@ import DigitalRightsAdvisorPage from './pages/DigitalRightsAdvisorPage';
 import HowItWorksPage from './pages/HowItWorksPage';
 import PrivacyPolicyPage from './pages/PrivacyPolicyPage';
 import TermsOfServicePage from './pages/TermsOfServicePage';
-import { ArrowRight, Scale, Menu, X } from 'lucide-react';
+import { ArrowRight, Scales as Scale, List as Menu, X } from '@phosphor-icons/react';
 
 function App() {
   const [analysis, setAnalysis] = useState(null);
@@ -50,9 +50,9 @@ function App() {
 
   const navLinks = [
     { to: "/solutions", label: "Solutions" },
-    { to: "/digital-rights", label: "IP & Gaming Advisor" },
-    { to: "/legal-database", label: "Legal Database" },
-    { to: "/how-it-works", label: "How it Works" },
+    { to: "/digital-rights", label: "Digital rights" },
+    { to: "/legal-database", label: "Legal database" },
+    { to: "/how-it-works", label: "How it works" },
   ];
 
   return (
@@ -118,7 +118,7 @@ function App() {
               onClick={() => setMobileMenuOpen(false)}
               className="block w-full btn-primary py-3 font-ui text-sm text-center mt-3"
             >
-              Start Claim
+              Start an analysis
             </Link>
           </div>
         )}
@@ -131,9 +131,9 @@ function App() {
           <Route path="/upload" element={
             <div className="py-12 md:py-20">
               <div className="text-center mb-10 animate-fade-in-up">
-                <h2 className="text-3xl md:text-4xl font-display font-bold text-[var(--color-ink)] mb-3">Start Your Legal Claim</h2>
+                <h2 className="text-3xl md:text-4xl font-display font-bold text-[var(--color-ink)] mb-3">Describe your issue</h2>
                 <p className="text-[var(--color-ink-muted)] max-w-xl mx-auto font-body">
-                  Describe your situation below. Our AI will analyze your case and prepare a professional legal notice.
+                  Tell us what happened to explore possible legal issues and prepare a notice draft for review.
                 </p>
               </div>
               <FileUpload onAnalysisComplete={handleAnalysisComplete} />
@@ -189,7 +189,7 @@ function App() {
                 <span className="text-lg font-display font-bold text-[var(--color-ink)]">Adhikar<span className="text-[var(--color-accent)]">.ai</span></span>
               </div>
               <p className="text-[var(--color-ink-muted)] text-sm leading-relaxed font-body">
-                AI-powered legal assistant making justice accessible to every Indian citizen.
+                Legal information and notice drafts for people in India.
               </p>
             </div>
 
@@ -198,8 +198,8 @@ function App() {
               <h4 className="text-[var(--color-ink)] font-ui font-semibold mb-4 text-sm">Product</h4>
               <ul className="space-y-2.5 text-sm text-[var(--color-ink-muted)] font-ui">
                 <li><Link to="/solutions" className="hover:text-[var(--color-ink)] transition-colors">Solutions</Link></li>
-                <li><Link to="/digital-rights" className="hover:text-[var(--color-ink)] transition-colors flex items-center gap-1.5"><span>IP & Gaming Advisor</span><span className="text-[9px] px-1.5 py-0.2 rounded bg-amber-200 text-amber-900 font-bold">NEW</span></Link></li>
-                <li><Link to="/how-it-works" className="hover:text-[var(--color-ink)] transition-colors">How it Works</Link></li>
+                <li><Link to="/digital-rights" className="hover:text-[var(--color-ink)] transition-colors flex items-center gap-1.5"><span>Digital rights</span><span className="text-[9px] px-1.5 py-0.2 rounded bg-amber-200 text-amber-900 font-bold">NEW</span></Link></li>
+                <li><Link to="/how-it-works" className="hover:text-[var(--color-ink)] transition-colors">How it works</Link></li>
                 <li><Link to="/upload" className="hover:text-[var(--color-ink)] transition-colors">Start a Claim</Link></li>
               </ul>
             </div>
@@ -209,7 +209,7 @@ function App() {
               <h4 className="text-[var(--color-ink)] font-ui font-semibold mb-4 text-sm">Resources</h4>
               <ul className="space-y-2.5 text-sm text-[var(--color-ink-muted)] font-ui">
                 <li><Link to="/digital-rights" className="hover:text-[var(--color-ink)] transition-colors">Digital Media & Creator Law</Link></li>
-                <li><Link to="/legal-database" className="hover:text-[var(--color-ink)] transition-colors">Legal Database</Link></li>
+                <li><Link to="/legal-database" className="hover:text-[var(--color-ink)] transition-colors">Legal database</Link></li>
                 <li><a href="https://consumerhelpline.gov.in" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-ink)] transition-colors">Consumer Helpline</a></li>
                 <li><a href="https://services.india.gov.in" target="_blank" rel="noopener noreferrer" className="hover:text-[var(--color-ink)] transition-colors">Government Services</a></li>
               </ul>

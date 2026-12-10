@@ -63,7 +63,7 @@ const LegalDatabasePage = () => {
                 </p>
             </div>
 
-            {/* Search & Filter — fixed icon overlap */}
+            {/* Search & Filter | fixed icon overlap */}
             <div className="max-w-3xl mx-auto mb-10">
                 <div className="paper-card p-4 flex flex-col md:flex-row gap-3">
                     <div className="flex-1 relative">

@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════
-// ADHIKAR.AI — COMPREHENSIVE INDIAN LEGAL DATABASE
+// ADHIKAR.AI | COMPREHENSIVE INDIAN LEGAL DATABASE
 // 40+ Major Acts | 500+ Key Sections
 // ═══════════════════════════════════════════════════════════════
 
@@ -11,7 +11,7 @@ const legalDatabase = [
         lastVerified: "29 July 2026",
         sources: [
             {
-                label: "Official Constitution — Legislative Department (as on 1 May 2026)",
+                label: "Official Constitution | Legislative Department (as on 1 May 2026)",
                 url: "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
             }
         ],
@@ -28,17 +28,17 @@ const legalDatabase = [
         ]
     },
     {
-        act: "Fundamental Rights — Constitution of India (Part III)",
+        act: "Fundamental Rights | Constitution of India (Part III)",
         category: "Fundamental Rights",
         lastVerified: "29 July 2026",
         note: "Part III covers Articles 12–35. Articles 12 & 13 fall under the 'General' preliminary heading defining the State and judicial review (not substantive fundamental rights). The six Fundamental Rights clusters are Articles 14–30 and Article 32. Article 31 was repealed by the 44th Constitutional Amendment Act, 1978 and shifted to Article 300A as a legal right; Articles 31A–31C remain under 'Saving of Certain Laws'.",
         sources: [
             {
-                label: "Official Constitution — Legislative Department (as on 1 May 2026)",
+                label: "Official Constitution | Legislative Department (as on 1 May 2026)",
                 url: "https://www.legislative.gov.in/static/uploads/2025/07/c9fe9c9b6840524844316f74bb1c556c.pdf"
             },
             {
-                label: "Part III educational archive — Centre for Law and Policy Research",
+                label: "Part III educational archive | Centre for Law and Policy Research",
                 url: "https://www.constitutionofindia.net/parts/part-iii/"
             }
         ],
@@ -79,9 +79,9 @@ const legalDatabase = [
         sections: [
             { section: "Section 3", title: "Right to Information", description: "Every citizen has the right to access information from public authorities." },
             { section: "Section 4", title: "Proactive Disclosure", description: "Every public authority shall proactively disclose information." },
-            { section: "Section 6", title: "Request Process", description: "Procedure for making an RTI request—submit to designated officer with prescribed fee." },
+            { section: "Section 6", title: "Request Process", description: "Procedure for making an RTI request - submit to designated officer with prescribed fee." },
             { section: "Section 7", title: "Response Timeline", description: "Timeline for response: 30 days from receipt of application." },
-            { section: "Section 8", title: "Exemptions", description: "Information exempt from disclosure—national security, privacy, cabinet papers." },
+            { section: "Section 8", title: "Exemptions", description: "Information exempt from disclosure - national security, privacy, cabinet papers." },
             { section: "Section 19", title: "Appeals", description: "First and second appeal procedures against information denial." },
         ]
     },
@@ -122,10 +122,10 @@ const legalDatabase = [
         category: "Criminal Law",
         sections: [
             { section: "Section 41", title: "When Police May Arrest", description: "Circumstances under which police can arrest without warrant." },
-            { section: "Section 41A", title: "Notice of Appearance", description: "Notice of appearance before police officer—protects against arbitrary arrest." },
+            { section: "Section 41A", title: "Notice of Appearance", description: "Notice of appearance before police officer - protects against arbitrary arrest." },
             { section: "Section 125", title: "Maintenance Order", description: "Order for maintenance of wife, children, and parents." },
             { section: "Section 144", title: "Prohibitory Order", description: "Power to issue order in urgent cases of nuisance or apprehended danger." },
-            { section: "Section 154", title: "FIR", description: "Information in cognizable cases—First Information Report procedure." },
+            { section: "Section 154", title: "FIR", description: "Information in cognizable cases - First Information Report procedure." },
             { section: "Section 156", title: "Police Investigation", description: "Police officer's power to investigate cognizable cases." },
             { section: "Section 161", title: "Examination of Witnesses", description: "Oral examination of persons acquainted with facts of the case." },
             { section: "Section 164", title: "Recording Confessions", description: "Process of recording confessions and statements before Magistrate." },
@@ -141,7 +141,7 @@ const legalDatabase = [
             { section: "Section 437", title: "Bail in Non-Bailable Offences", description: "When bail may be taken in case of non-bailable offences." },
             { section: "Section 438", title: "Anticipatory Bail", description: "Direction for grant of bail to person apprehending arrest." },
             { section: "Section 439", title: "Special Powers of High Court", description: "Special powers of High Court or Court of Session regarding bail." },
-            { section: "Section 482", title: "Inherent Powers", description: "Inherent powers of High Court—quash proceedings to prevent abuse of process." },
+            { section: "Section 482", title: "Inherent Powers", description: "Inherent powers of High Court - quash proceedings to prevent abuse of process." },
         ]
     },
     {
@@ -153,8 +153,8 @@ const legalDatabase = [
             { section: "Section 24", title: "Confession by Inducement", description: "Confession caused by inducement, threat, or promise is inadmissible." },
             { section: "Section 27", title: "Discovery Information", description: "How much of information received from accused may be proved." },
             { section: "Section 32", title: "Dying Declaration", description: "Statement relating to cause of death or circumstances of transaction." },
-            { section: "Section 45", title: "Expert Opinions", description: "Opinions of experts—points of science, art, foreign law, handwriting." },
-            { section: "Section 65B", title: "Electronic Records", description: "Admissibility of electronic records—certificate for electronic evidence." },
+            { section: "Section 45", title: "Expert Opinions", description: "Opinions of experts - points of science, art, foreign law, handwriting." },
+            { section: "Section 65B", title: "Electronic Records", description: "Admissibility of electronic records - certificate for electronic evidence." },
             { section: "Section 101", title: "Burden of Proof", description: "Whoever desires court to give judgment must prove those facts." },
             { section: "Section 113B", title: "Dowry Death Presumption", description: "Court shall presume dowry death if cruelty shown within 7 years." },
             { section: "Section 114", title: "Court Presumption", description: "Court may presume existence of certain facts." },
@@ -168,33 +168,33 @@ const legalDatabase = [
         sections: [
             { section: "Section 2(1)", title: "Consumer Definition", description: "Person who buys goods or avails services for consideration." },
             { section: "Section 2(6)", title: "Complaint", description: "Defines what constitutes a consumer complaint." },
-            { section: "Section 2(11)", title: "Deficiency", description: "Defines deficiency in service—any fault, imperfection, or shortcoming." },
+            { section: "Section 2(11)", title: "Deficiency", description: "Defines deficiency in service - any fault, imperfection, or shortcoming." },
             { section: "Section 2(28)", title: "Misleading Advertisement", description: "Any advertisement that falsely describes or gives false guarantee." },
             { section: "Section 2(42)", title: "Unfair Contract", description: "Defines contracts that are one-sided and unreasonable." },
             { section: "Section 10", title: "Central Consumer Authority", description: "Establishment of Central Consumer Protection Authority." },
             { section: "Section 18", title: "Authority Powers", description: "Powers to investigate, recall products, and impose penalties." },
-            { section: "Section 21", title: "Penalty for False Ads", description: "Penalty for misleading advertisements—up to ₹10 lakh fine." },
+            { section: "Section 21", title: "Penalty for False Ads", description: "Penalty for misleading advertisements - up to ₹10 lakh fine." },
             { section: "Section 34", title: "District Commission", description: "Establishment and jurisdiction of District Consumer Commission." },
             { section: "Section 35", title: "Unfair Trade Practices", description: "Provisions for unfair or restrictive trade practices." },
             { section: "Section 38", title: "Filing Complaint", description: "Procedure for filing consumer complaints." },
             { section: "Section 39", title: "Admissibility", description: "Admissibility of complaints and required documentation." },
             { section: "Section 47", title: "Jurisdiction", description: "District Commission jurisdiction for complaints up to ₹1 Crore." },
-            { section: "Section 58", title: "State Commission", description: "Appeals from District Commission—complaints ₹1 Cr to ₹10 Cr." },
-            { section: "Section 67", title: "Mediation", description: "Mediation of consumer disputes—alternative dispute resolution." },
+            { section: "Section 58", title: "State Commission", description: "Appeals from District Commission - complaints ₹1 Cr to ₹10 Cr." },
+            { section: "Section 67", title: "Mediation", description: "Mediation of consumer disputes - alternative dispute resolution." },
             { section: "Section 69", title: "Limitation Period", description: "Complaints must be filed within 2 years from when cause of action arose. Delay may be condoned if sufficient cause shown." },
             { section: "Section 84", title: "Liability of Product Manufacturer", description: "Manufacturer liable if product has manufacturing defect, design defect, deviation from specs, fails express warranty, or lacks adequate usage instructions/warnings." },
-            { section: "Section 89", title: "Punishment for False Advertisements", description: "False or misleading advertisement—up to 2 years imprisonment and ₹10 lakh fine; repeat offence—up to 5 years and ₹50 lakh fine." },
+            { section: "Section 89", title: "Punishment for False Advertisements", description: "False or misleading advertisement - up to 2 years imprisonment and ₹10 lakh fine; repeat offence - up to 5 years and ₹50 lakh fine." },
         ]
     },
     {
         act: "Negotiable Instruments Act, 1881",
         category: "Financial Law",
         sections: [
-            { section: "Section 4", title: "Promissory Note", description: "Definition of promissory note—instrument in writing with unconditional promise." },
+            { section: "Section 4", title: "Promissory Note", description: "Definition of promissory note - instrument in writing with unconditional promise." },
             { section: "Section 5", title: "Bill of Exchange", description: "Instrument directing a certain person to pay a certain sum." },
             { section: "Section 6", title: "Cheque", description: "Bill of exchange drawn on a specified banker payable on demand." },
             { section: "Section 118", title: "Presumptions", description: "Presumption as to consideration, date, time, holder in due course." },
-            { section: "Section 138", title: "Dishonour of Cheque", description: "Criminal offence for bounced cheques—up to 2 years imprisonment." },
+            { section: "Section 138", title: "Dishonour of Cheque", description: "Criminal offence for bounced cheques - up to 2 years imprisonment." },
             { section: "Section 139", title: "Presumption of Debt", description: "Court shall presume that holder received cheque for discharge of debt." },
             { section: "Section 141", title: "Company Offences", description: "Liability of directors for cheque dishonour offences." },
             { section: "Section 142", title: "Cognizance", description: "Procedure for filing complaints for cheque dishonour." },
@@ -221,7 +221,7 @@ const legalDatabase = [
             { section: "Section 9", title: "Operational Creditor", description: "Operational creditor may file application for resolution." },
             { section: "Section 10", title: "Debtor Application", description: "Corporate debtor may itself file for insolvency resolution." },
             { section: "Section 12", title: "Resolution Timeline", description: "Insolvency resolution process must be completed within 330 days." },
-            { section: "Section 29A", title: "Resolution Applicant", description: "Persons not eligible to be resolution applicant—wilful defaulters, etc." },
+            { section: "Section 29A", title: "Resolution Applicant", description: "Persons not eligible to be resolution applicant - wilful defaulters, etc." },
             { section: "Section 33", title: "Liquidation Order", description: "Adjudicating authority may order liquidation of corporate debtor." },
         ]
     },
@@ -238,7 +238,7 @@ const legalDatabase = [
             { section: "Section 16", title: "Undue Influence", description: "When one party dominates the will of the other." },
             { section: "Section 17", title: "Fraud", description: "Definition of fraud in contractual agreements." },
             { section: "Section 23", title: "Unlawful Consideration", description: "Consideration or object of agreement is unlawful if opposed to public policy." },
-            { section: "Section 56", title: "Frustration", description: "Agreement to do impossible act is void—doctrine of frustration." },
+            { section: "Section 56", title: "Frustration", description: "Agreement to do impossible act is void - doctrine of frustration." },
             { section: "Section 73", title: "Compensation for Breach", description: "Right to compensation for loss caused by breach of contract." },
             { section: "Section 74", title: "Liquidated Damages", description: "Reasonable compensation for breach when penalty is stipulated." },
             { section: "Section 124", title: "Indemnity", description: "Contract by which one party promises to save from loss." },
@@ -269,10 +269,10 @@ const legalDatabase = [
             { section: "Section 5", title: "Extension of Time", description: "Extension of prescribed period if sufficient cause shown." },
             { section: "Section 12", title: "Exclusion of Time", description: "Exclusion of time in computing period of limitation." },
             { section: "Section 14", title: "Exclusion for Bona Fide", description: "Exclusion of time for proceedings in wrong court." },
-            { section: "Section 17", title: "Fraud Effect", description: "Effect of fraud or mistake—limitation begins from discovery." },
-            { section: "Article 54", title: "Suit for Damages", description: "Limitation period for suit claiming damages—3 years." },
-            { section: "Article 58", title: "Declaration Suit", description: "Limitation period for suit for declaration—3 years." },
-            { section: "Article 113", title: "Residuary", description: "Suits for which no specific period prescribed—3 years." },
+            { section: "Section 17", title: "Fraud Effect", description: "Effect of fraud or mistake - limitation begins from discovery." },
+            { section: "Article 54", title: "Suit for Damages", description: "Limitation period for suit claiming damages - 3 years." },
+            { section: "Article 58", title: "Declaration Suit", description: "Limitation period for suit for declaration - 3 years." },
+            { section: "Article 113", title: "Residuary", description: "Suits for which no specific period prescribed - 3 years." },
         ]
     },
     {
@@ -281,7 +281,7 @@ const legalDatabase = [
         sections: [
             { section: "Order I", title: "Parties to Suits", description: "Rules about who may be joined as parties to a suit." },
             { section: "Order VII Rule 11", title: "Rejection of Plaint", description: "Grounds on which a plaint may be rejected by court." },
-            { section: "Order IX", title: "Appearance of Parties", description: "Consequences of non-appearance—dismissal or ex-parte decree." },
+            { section: "Order IX", title: "Appearance of Parties", description: "Consequences of non-appearance - dismissal or ex-parte decree." },
             { section: "Order XXXIX", title: "Temporary Injunctions", description: "Grant of temporary injunctions and interlocutory orders." },
             { section: "Section 9", title: "Court Jurisdiction", description: "Courts shall have jurisdiction to try all civil suits." },
             { section: "Section 80", title: "Notice to Government", description: "Mandatory 2-month notice before suing government." },
@@ -299,14 +299,14 @@ const legalDatabase = [
         sections: [
             { section: "Section 5", title: "Transfer Defined", description: "Transfer of property means an act by which a person conveys property to another." },
             { section: "Section 10", title: "Condition Restraining Alienation", description: "Condition restraining transfer is void where transfer is absolute." },
-            { section: "Section 52", title: "Lis Pendens", description: "Transfer of property during pendency of suit—doctrine of lis pendens." },
+            { section: "Section 52", title: "Lis Pendens", description: "Transfer of property during pendency of suit - doctrine of lis pendens." },
             { section: "Section 53A", title: "Part Performance", description: "Transferee in possession protected despite incomplete transfer." },
             { section: "Section 54", title: "Sale", description: "Sale is transfer of ownership in exchange for price paid or promised." },
             { section: "Section 58", title: "Mortgage", description: "Transfer of interest in specific immovable property for securing debt." },
             { section: "Section 105", title: "Lease Defined", description: "Lease is transfer of right to enjoy immovable property for a term." },
             { section: "Section 106", title: "Duration and Termination", description: "Duration and notice period for lease termination." },
             { section: "Section 108", title: "Rights of Lessee", description: "Rights and liabilities of lessor and lessee." },
-            { section: "Section 111", title: "Lease Determination", description: "How a lease may be determined—efflux, notice, forfeiture, etc." },
+            { section: "Section 111", title: "Lease Determination", description: "How a lease may be determined - efflux, notice, forfeiture, etc." },
         ]
     },
     {
@@ -348,11 +348,11 @@ const legalDatabase = [
         act: "Hindu Marriage Act, 1955",
         category: "Family Law",
         sections: [
-            { section: "Section 5", title: "Conditions for Marriage", description: "Conditions for a valid Hindu marriage—age, consent, degrees of prohibited relationship." },
+            { section: "Section 5", title: "Conditions for Marriage", description: "Conditions for a valid Hindu marriage - age, consent, degrees of prohibited relationship." },
             { section: "Section 9", title: "Restitution of Conjugal Rights", description: "Court can order a spouse to resume cohabitation." },
             { section: "Section 11", title: "Void Marriage", description: "Marriage in contravention of conditions is null and void." },
             { section: "Section 12", title: "Voidable Marriage", description: "Marriage may be annulled on grounds of impotency, fraud, etc." },
-            { section: "Section 13", title: "Divorce", description: "Grounds for divorce—cruelty, desertion, conversion, unsoundness of mind." },
+            { section: "Section 13", title: "Divorce", description: "Grounds for divorce - cruelty, desertion, conversion, unsoundness of mind." },
             { section: "Section 13B", title: "Mutual Consent Divorce", description: "Divorce by mutual consent after cooling period." },
             { section: "Section 24", title: "Interim Maintenance", description: "Interim maintenance during pendency of divorce proceedings." },
             { section: "Section 25", title: "Permanent Alimony", description: "Court may order permanent maintenance and alimony." },
@@ -389,7 +389,7 @@ const legalDatabase = [
         sections: [
             { section: "Section 2", title: "Dowry Defined", description: "Any property or valuable security given directly or indirectly." },
             { section: "Section 3", title: "Penalty for Giving/Taking Dowry", description: "Minimum 5 years imprisonment and fine not less than ₹15,000." },
-            { section: "Section 4", title: "Demand of Dowry", description: "Penalty for demanding dowry—6 months to 2 years imprisonment." },
+            { section: "Section 4", title: "Demand of Dowry", description: "Penalty for demanding dowry - 6 months to 2 years imprisonment." },
             { section: "Section 6", title: "Dowry to Be Held in Trust", description: "Dowry must be held by woman for her benefit." },
         ]
     },
@@ -441,7 +441,7 @@ const legalDatabase = [
         sections: [
             { section: "Section 6", title: "Contributions", description: "12% contribution by employer and employee to provident fund." },
             { section: "Section 7A", title: "Determination of Dues", description: "Authorities to determine money due from employer." },
-            { section: "Section 14", title: "Penalties", description: "Punishment for default—1 to 3 years imprisonment and fine." },
+            { section: "Section 14", title: "Penalties", description: "Punishment for default - 1 to 3 years imprisonment and fine." },
         ]
     },
     {
@@ -472,15 +472,15 @@ const legalDatabase = [
         category: "Cyber Law",
         sections: [
             { section: "Section 43", title: "Unauthorized Access", description: "Penalty for damage to computer systems and unauthorized access." },
-            { section: "Section 43A", title: "Data Protection", description: "Compensation for failure to protect data—corporate negligence." },
+            { section: "Section 43A", title: "Data Protection", description: "Compensation for failure to protect data - corporate negligence." },
             { section: "Section 65", title: "Tampering with Source Code", description: "Punishment for tampering with computer source documents." },
             { section: "Section 66", title: "Computer Crimes", description: "Punishment for hacking and computer-related offences." },
             { section: "Section 66A", title: "Offensive Messages", description: "Struck down by SC, but related provisions under 67." },
             { section: "Section 66B", title: "Receiving Stolen Computer", description: "Punishment for dishonestly receiving stolen computer resource." },
-            { section: "Section 66C", title: "Identity Theft", description: "Fraudulently using electronic signatures or passwords—up to 3 years." },
-            { section: "Section 66D", title: "Cheating by Personation", description: "Cheating using computer resources—up to 3 years." },
-            { section: "Section 66E", title: "Violation of Privacy", description: "Capturing or publishing private images—up to 3 years." },
-            { section: "Section 66F", title: "Cyber Terrorism", description: "Intentionally threatening India's sovereignty—life imprisonment." },
+            { section: "Section 66C", title: "Identity Theft", description: "Fraudulently using electronic signatures or passwords - up to 3 years." },
+            { section: "Section 66D", title: "Cheating by Personation", description: "Cheating using computer resources - up to 3 years." },
+            { section: "Section 66E", title: "Violation of Privacy", description: "Capturing or publishing private images - up to 3 years." },
+            { section: "Section 66F", title: "Cyber Terrorism", description: "Intentionally threatening India's sovereignty - life imprisonment." },
             { section: "Section 67", title: "Publishing Obscene Content", description: "Publishing obscene material in electronic form." },
             { section: "Section 67A", title: "Sexually Explicit Material", description: "Publishing sexually explicit material electronically." },
             { section: "Section 67B", title: "Child Pornography", description: "Publishing or transmitting child sexually exploitative material." },
@@ -497,7 +497,7 @@ const legalDatabase = [
         lastVerified: "29 July 2026",
         sources: [
             {
-                label: "Copyright Office of India — Official Portal",
+                label: "Copyright Office of India | Official Portal",
                 url: "https://copyright.gov.in"
             }
         ],
@@ -518,7 +518,7 @@ const legalDatabase = [
         lastVerified: "29 July 2026",
         sources: [
             {
-                label: "Intellectual Property India — Controller General of Patents, Designs and Trade Marks",
+                label: "Intellectual Property India | Controller General of Patents, Designs and Trade Marks",
                 url: "https://ipindia.gov.in"
             }
         ],
@@ -546,7 +546,7 @@ const legalDatabase = [
         lastVerified: "29 July 2026",
         sources: [
             {
-                label: "Ministry of Electronics and Information Technology — Official Gazette",
+                label: "Ministry of Electronics and Information Technology | Official Gazette",
                 url: "https://www.meity.gov.in"
             }
         ],
@@ -563,16 +563,16 @@ const legalDatabase = [
         act: "POCSO (Protection of Children from Sexual Offences Act), 2012",
         category: "Child Protection",
         sections: [
-            { section: "Section 3", title: "Penetrative Sexual Assault", description: "Definition and punishment—minimum 10 years to life imprisonment." },
-            { section: "Section 5", title: "Aggravated Assault", description: "By police officer, family member, institution staff—minimum 20 years." },
-            { section: "Section 7", title: "Sexual Assault", description: "Sexual contact without penetration—3 to 5 years imprisonment." },
-            { section: "Section 9", title: "Aggravated Sexual Assault", description: "By person in authority or trust—5 to 7 years imprisonment." },
+            { section: "Section 3", title: "Penetrative Sexual Assault", description: "Definition and punishment - minimum 10 years to life imprisonment." },
+            { section: "Section 5", title: "Aggravated Assault", description: "By police officer, family member, institution staff - minimum 20 years." },
+            { section: "Section 7", title: "Sexual Assault", description: "Sexual contact without penetration - 3 to 5 years imprisonment." },
+            { section: "Section 9", title: "Aggravated Sexual Assault", description: "By person in authority or trust - 5 to 7 years imprisonment." },
             { section: "Section 11", title: "Sexual Harassment", description: "Showing pornography, stalking, or enticing child." },
             { section: "Section 14", title: "Using Child for Pornography", description: "5 to 7 years imprisonment and fine." },
-            { section: "Section 19", title: "Mandatory Reporting", description: "Any person knowing of offence must report—failure is punishable." },
+            { section: "Section 19", title: "Mandatory Reporting", description: "Any person knowing of offence must report - failure is punishable." },
             { section: "Section 29", title: "Burden of Proof", description: "Accused presumed guilty until proven innocent." },
             { section: "Section 33", title: "Procedure for Children", description: "Child-friendly procedure for recording evidence." },
-            { section: "Section 36", title: "In-Camera Trial", description: "Trial to be conducted in camera—no public access." },
+            { section: "Section 36", title: "In-Camera Trial", description: "Trial to be conducted in camera - no public access." },
         ]
     },
     {
@@ -586,8 +586,8 @@ const legalDatabase = [
             { section: "Section 18", title: "Orders for Children", description: "Orders the Board may pass regarding child in conflict with law." },
             { section: "Section 21", title: "Prohibited Sentences", description: "A child in conflict with law cannot be sentenced to death or life imprisonment without the possibility of release." },
             { section: "Section 56", title: "Adoption", description: "Adoption of orphan, abandoned, and surrendered children." },
-            { section: "Section 75", title: "Punishment for Cruelty", description: "Cruelty to a child—imprisonment up to 3 years." },
-            { section: "Section 77", title: "Child Labour", description: "Employment of child by employer—punishable offence." },
+            { section: "Section 75", title: "Punishment for Cruelty", description: "Cruelty to a child - imprisonment up to 3 years." },
+            { section: "Section 77", title: "Child Labour", description: "Employment of child by employer - punishable offence." },
         ]
     },
 
@@ -612,7 +612,7 @@ const legalDatabase = [
             { section: "Section 20", title: "Healthcare", description: "Health services for persons with disabilities." },
             { section: "Section 34", title: "Reservation in Employment", description: "4% reservation in government jobs for persons with disabilities." },
             { section: "Section 89", title: "Punishment for Abuse", description: "Punishment for intentionally insulting or intimidating PWD." },
-            { section: "Section 92", title: "Punishment for Fraud", description: "Fraud to avail benefits meant for PWD—fine up to ₹1 lakh." },
+            { section: "Section 92", title: "Punishment for Fraud", description: "Fraud to avail benefits meant for PWD - fine up to ₹1 lakh." },
         ]
     },
 
@@ -669,9 +669,9 @@ const legalDatabase = [
         sections: [
             { section: "Section 12", title: "Free Legal Aid", description: "Criteria for persons entitled to free legal services." },
             { section: "Section 19", title: "Lok Adalat", description: "Organisation of Lok Adalats for settlement of disputes." },
-            { section: "Section 20", title: "Cognizance by Lok Adalat", description: "Lok Adalat jurisdiction—pending or pre-litigation cases." },
-            { section: "Section 21", title: "Award of Lok Adalat", description: "Award of Lok Adalat is deemed a decree—final and binding." },
-            { section: "Section 22B", title: "Permanent Lok Adalat", description: "For public utility services—electricity, transport, telecom, etc." },
+            { section: "Section 20", title: "Cognizance by Lok Adalat", description: "Lok Adalat jurisdiction - pending or pre-litigation cases." },
+            { section: "Section 21", title: "Award of Lok Adalat", description: "Award of Lok Adalat is deemed a decree - final and binding." },
+            { section: "Section 22B", title: "Permanent Lok Adalat", description: "For public utility services - electricity, transport, telecom, etc." },
         ]
     },
 
@@ -688,7 +688,7 @@ const legalDatabase = [
             { section: "Section 166", title: "Accident Claims", description: "Right to claim compensation through Motor Accidents Claims Tribunal." },
             { section: "Section 177", title: "General Penalty", description: "Fine up to ₹500 for contravention where no specific penalty." },
             { section: "Section 184", title: "Dangerous Driving", description: "Imprisonment up to 6 months or fine up to ₹1,000." },
-            { section: "Section 185", title: "Drunk Driving", description: "Punishment for driving under influence—up to 6 months and ₹10,000." },
+            { section: "Section 185", title: "Drunk Driving", description: "Punishment for driving under influence - up to 6 months and ₹10,000." },
             { section: "Section 196", title: "Owner's Liability", description: "Owner liable for driver's offence if vehicle with consent." },
         ]
     },
@@ -698,12 +698,12 @@ const legalDatabase = [
         act: "Companies Act, 2013",
         category: "Corporate Law",
         sections: [
-            { section: "Section 2(68)", title: "Private Company", description: "Definition—restricts transfer of shares, limits members to 200." },
+            { section: "Section 2(68)", title: "Private Company", description: "Definition - restricts transfer of shares, limits members to 200." },
             { section: "Section 2(62)", title: "One Person Company (OPC)", description: "A company that has only one person as its member." },
             { section: "Section 2(71)", title: "Public Company", description: "A company that is not a private company, subject to the Act's requirements." },
             { section: "Section 3", title: "Formation of Company", description: "Formation of public, private, and one person companies for a lawful purpose." },
             { section: "Section 7", title: "Incorporation", description: "Procedure for incorporation of a company." },
-            { section: "Section 166", title: "Director's Duties", description: "Duties of directors—act in good faith for benefit of company." },
+            { section: "Section 166", title: "Director's Duties", description: "Duties of directors - act in good faith for benefit of company." },
             { section: "Section 173", title: "Board Meetings", description: "Minimum 4 board meetings per year required." },
             { section: "Section 185", title: "Loan to Directors", description: "Prohibition on loans to directors or related parties." },
             { section: "Section 245", title: "Class Action Suit", description: "Members, depositors can file class action against company." },
@@ -751,8 +751,8 @@ const legalDatabase = [
         category: "Criminal Law",
         sections: [
             { section: "Section 3", title: "Licence for Firearms", description: "No person shall acquire, possess, or carry firearms without licence." },
-            { section: "Section 25", title: "Punishment", description: "Manufacturing or selling unlicensed arms—minimum 3 years imprisonment." },
-            { section: "Section 27", title: "Using Arms", description: "Using arms to commit offence—minimum 7 years imprisonment." },
+            { section: "Section 25", title: "Punishment", description: "Manufacturing or selling unlicensed arms - minimum 3 years imprisonment." },
+            { section: "Section 27", title: "Using Arms", description: "Using arms to commit offence - minimum 7 years imprisonment." },
         ]
     },
     {
@@ -760,9 +760,9 @@ const legalDatabase = [
         category: "Criminal Law",
         sections: [
             { section: "Section 8", title: "Prohibition", description: "No person shall produce, manufacture, sell, or possess narcotic drugs." },
-            { section: "Section 20", title: "Cannabis Punishment", description: "Small quantity—up to 1 year, commercial quantity—10 to 20 years." },
+            { section: "Section 20", title: "Cannabis Punishment", description: "Small quantity - up to 1 year, commercial quantity - 10 to 20 years." },
             { section: "Section 21", title: "Manufactured Drugs", description: "Punishment for contravention involving manufactured drugs." },
-            { section: "Section 27", title: "Consumption", description: "Punishment for consumption of narcotic drug—up to 1 year for first offence." },
+            { section: "Section 27", title: "Consumption", description: "Punishment for consumption of narcotic drug - up to 1 year for first offence." },
             { section: "Section 37", title: "Bail Restrictions", description: "Bail shall not be granted unless court is satisfied no further offence likely." },
         ]
     },
@@ -813,7 +813,7 @@ const legalDatabase = [
             { section: "Section 26", title: "Market Value", description: "Market value shall be determined by collector using prescribed method." },
             { section: "Section 28", title: "Solatium", description: "100% solatium (additional payment) above market value for compulsory acquisition." },
             { section: "Section 30", title: "Compensation in Rural Areas", description: "Enhanced compensation multiplier for rural land acquisition." },
-            { section: "Section 38", title: "Emergency Acquisition", description: "Procedure for emergency requisition—rare circumstances only." },
+            { section: "Section 38", title: "Emergency Acquisition", description: "Procedure for emergency requisition - rare circumstances only." },
         ]
     },
 ];

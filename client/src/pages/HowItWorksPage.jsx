@@ -12,7 +12,7 @@ const HowItWorksPage = () => (
 
         <div className="max-w-3xl mx-auto space-y-8">
             {[
-                { step: "01", icon: <FileCheck className="w-7 h-7 text-[var(--color-accent)]" />, title: "Describe Your Issue", desc: "Tell us what happened in plain language. No legal jargon needed. Simply explain the situation — what went wrong, who is responsible, and what you want resolved. Optionally upload evidence like receipts, photos, or contracts." },
+                { step: "01", icon: <FileCheck className="w-7 h-7 text-[var(--color-accent)]" />, title: "Describe Your Issue", desc: "Tell us what happened in plain language. No legal jargon needed. Simply explain the situation | what went wrong, who is responsible, and what you want resolved. Optionally upload evidence like receipts, photos, or contracts." },
                 { step: "02", icon: <BookOpen className="w-7 h-7 text-[var(--color-amber)]" />, title: "AI Analyzes Your Case", desc: "The server tries Groq-powered analysis and falls back to predefined keyword rules if it is unavailable. Results suggest a possible issue and provision; neither path independently verifies legal conclusions." },
                 { step: "03", icon: <Send className="w-7 h-7 text-[var(--color-green)]" />, title: "Receive Your Legal Notice", desc: "The server generates a draft using AI or a template. Review and edit it, then export a PDF in your browser. Ask a qualified professional to check the facts, citations and any deadlines before use." },
             ].map((item, i) => (

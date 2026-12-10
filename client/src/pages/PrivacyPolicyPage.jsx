@@ -22,7 +22,7 @@ const PrivacyPolicyPage = () => (
 
                 <h3 className="font-display font-bold text-[var(--color-ink)] mt-4 mb-2">a) Information You Provide</h3>
                 <ul className="list-disc list-inside space-y-2 ml-2">
-                    <li><strong>Personal Details:</strong> Full name, email address, phone number, and residential address — used to populate legal notice drafts.</li>
+                    <li><strong>Personal Details:</strong> Full name, email address, phone number, and residential address | used to populate legal notice drafts.</li>
                     <li><strong>Case Details:</strong> The complaint or issue you describe, including service/product information, date of incident, opponent details, and desired resolution.</li>
                     <li><strong>Evidence Files:</strong> Documents, photographs, or images you upload as supporting evidence. File contents are read in your browser. The analysis and draft requests send the file name and type; image evidence may be embedded when you export a PDF.</li>
                 </ul>
@@ -55,13 +55,13 @@ const PrivacyPolicyPage = () => (
                 <p className="mb-3">Your data is shared with the following third-party services solely to provide the Service's functionality:</p>
                 <div className="space-y-3">
                     <div className="paper-card p-4">
-                        <p><strong>Groq Inc.</strong> — Your case description and personal details are sent to Groq's servers for AI processing. Provider retention and processing are subject to the applicable Groq terms and settings.</p>
+                        <p><strong>Groq Inc.</strong> | Your case description and personal details are sent to Groq's servers for AI processing. Provider retention and processing are subject to the applicable Groq terms and settings.</p>
                     </div>
                     <div className="paper-card p-4">
-                        <p><strong>Google Firebase Realtime Database</strong> — If configured, Firebase may store case descriptions, analysis, draft content and provided contact details.</p>
+                        <p><strong>Google Firebase Realtime Database</strong> | If configured, Firebase may store case descriptions, analysis, draft content and provided contact details.</p>
                     </div>
                     <div className="paper-card p-4">
-                        <p><strong>Vercel</strong> — Application hosting. Vercel may collect standard web server logs (IP addresses, request timestamps).</p>
+                        <p><strong>Vercel</strong> | Application hosting. Vercel may collect standard web server logs (IP addresses, request timestamps).</p>
                     </div>
                 </div>
             </section>
@@ -102,7 +102,7 @@ const PrivacyPolicyPage = () => (
                     <li><strong>Correct</strong> any inaccurate or incomplete data.</li>
                     <li><strong>Delete</strong> your data ("Right to Erasure").</li>
                     <li><strong>Withdraw consent</strong> for data processing at any time.</li>
-                    <li><strong>Grievance redressal</strong> — raise a complaint if you believe your data has been mishandled.</li>
+                    <li><strong>Grievance redressal</strong> | raise a complaint if you believe your data has been mishandled.</li>
                 </ul>
                 <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:privacy@adhikar.ai" className="text-[var(--color-accent)] hover:underline">privacy@adhikar.ai</a>.</p>
             </section>

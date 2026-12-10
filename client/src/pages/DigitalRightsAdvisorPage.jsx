@@ -206,7 +206,7 @@ const DigitalRightsAdvisorPage = () => {
                     Check Any Copyright, Game, or Digital Media Case
                 </h1>
                 <p className="text-[var(--color-ink-muted)] text-base md:text-lg font-body leading-relaxed">
-                    Ask in plain words — Adhikar.ai suggests possible licensing issues and legal risks and can prepare a draft notice. Results can be wrong; consult a qualified professional before acting.
+                    Ask in plain words | Adhikar.ai suggests possible licensing issues and legal risks and can prepare a draft notice. Results can be wrong; consult a qualified professional before acting.
                 </p>
 
                 {/* Quick Toggle Cheat Sheet */}

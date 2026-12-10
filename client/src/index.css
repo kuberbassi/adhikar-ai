@@ -1029,3 +1029,23 @@ textarea.input-warm {
     font-size: 13px;
   }
 }
+
+/* A quieter interface for legal information. */
+:root { --color-bg: #f8f7f3; --color-surface-warm: #f3f1eb; --color-border: #dedbd2; --color-ink: #252923; --color-ink-light: #50574e; --color-ink-muted: #626a60; --color-accent: #596a4b; --color-accent-dark: #3e5134; --color-accent-light: #93a484; font-family: 'Inter', sans-serif; }
+.brand-icon { background: var(--color-accent-dark); box-shadow: none; border-radius: 8px; }
+.navbar-glass { background: rgba(248,247,243,.97); box-shadow: none; }
+.hero-premium { min-height: 0; padding: clamp(4rem, 7vw, 6rem) 0; gap: clamp(2rem, 5vw, 5rem); }
+.hero-title { font-size: clamp(3rem, 5.5vw, 5.25rem); font-weight: 500; line-height: 1.05; letter-spacing: -.035em; }
+.hero-title span { color: var(--color-accent-dark); font-style: normal; font-weight: 500; }
+.hero-lede { font-family: 'Inter', sans-serif; font-size: 1.05rem; line-height: 1.7; }
+.micro-label { color: var(--color-accent-dark); font: 600 .75rem/1.4 'Inter', sans-serif; letter-spacing: 0; text-transform: none; }
+.case-preview { background: #fff; border: 1px solid var(--color-border); border-radius: 12px; box-shadow: 0 12px 32px rgba(30,35,28,.07); transform: none; backdrop-filter: none; }
+.case-preview::before { display: none; }
+.case-preview h2, .section-heading h2, .process-intro h2, .final-cta h2 { font-weight: 500; }
+.capability-card, .paper-card { box-shadow: none; border-radius: 12px; }
+.capability-card:hover, .paper-card:hover, .icon-box:hover { transform: none; box-shadow: none; }
+.process-panel { border-radius: 12px; box-shadow: none; }
+.footer-decorated { background-image: none; }
+.btn-primary, .btn-light { box-shadow: none; }
+@media (max-width: 768px) { .hero-premium { padding: 3rem 0; } .hero-title { font-size: clamp(2.7rem, 12vw, 4rem); } .case-preview { padding: 1.25rem; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

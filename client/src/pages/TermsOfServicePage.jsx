@@ -18,8 +18,8 @@ const TermsOfServicePage = () => (
                 <div className="flex items-start gap-3">
                     <AlertTriangle className="w-5 h-5 text-[var(--color-amber)] flex-shrink-0 mt-0.5" />
                     <div>
-                        <h3 className="font-display font-bold text-[var(--color-ink)] mb-1">Critical Disclaimer — Please Read Carefully</h3>
-                        <p>Adhikar.ai is an <strong>AI-assisted legal drafting tool</strong>. It does <strong>NOT</strong> provide legal advice, legal representation, or act as your lawyer. It is <strong>NOT</strong> a substitute for consultation with a qualified, licensed legal professional (Advocate). All AI-generated documents — including case analyses, legal notices, and recommendations — are drafting aids only and <strong>must be reviewed by a licensed advocate</strong> before being sent, filed, or relied upon in any legal proceeding.</p>
+                        <h3 className="font-display font-bold text-[var(--color-ink)] mb-1">Critical Disclaimer | Please Read Carefully</h3>
+                        <p>Adhikar.ai is an <strong>AI-assisted legal drafting tool</strong>. It does <strong>NOT</strong> provide legal advice, legal representation, or act as your lawyer. It is <strong>NOT</strong> a substitute for consultation with a qualified, licensed legal professional (Advocate). All AI-generated documents | including case analyses, legal notices, and recommendations | are drafting aids only and <strong>must be reviewed by a licensed advocate</strong> before being sent, filed, or relied upon in any legal proceeding.</p>
                     </div>
                 </div>
             </section>
@@ -91,9 +91,9 @@ const TermsOfServicePage = () => (
                 <h2 className="text-xl font-display font-bold text-[var(--color-ink)] mb-3">7. Third-Party Services</h2>
                 <p>The Service utilises the following third-party providers to deliver its functionality. By using Adhikar.ai, you also agree to their respective terms:</p>
                 <ul className="list-disc list-inside space-y-2 ml-2 mt-3">
-                    <li><strong>Groq Inc.</strong> — AI inference (Llama 3.3 70B model) for case analysis and draft generation.</li>
-                    <li><strong>Google Firebase</strong> — Secure case record storage and authentication.</li>
-                    <li><strong>Vercel</strong> — Application hosting and deployment.</li>
+                    <li><strong>Groq Inc.</strong> | AI inference (Llama 3.3 70B model) for case analysis and draft generation.</li>
+                    <li><strong>Google Firebase</strong> | Secure case record storage and authentication.</li>
+                    <li><strong>Vercel</strong> | Application hosting and deployment.</li>
                 </ul>
             </section>
 
