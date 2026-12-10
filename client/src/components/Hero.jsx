@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { totalActs, totalSections } from '../data/legalDatabase';
 import {
   ArrowRight, BookOpen, Check, CheckCircle2, Clock3, FileText,
-  Landmark, LockKeyhole, Scale, ShieldCheck, Sparkles, Gamepad2
+  Landmark, LockKeyhole, Scale, Gamepad2
 } from 'lucide-react';
 
 const capabilities = [
@@ -22,10 +22,8 @@ const steps = [
 const Hero = ({ onStart }) => (
   <div className="home-page">
     <section className="hero-premium">
-      <div className="hero-orb hero-orb-one" aria-hidden="true" />
-      <div className="hero-orb hero-orb-two" aria-hidden="true" />
       <div className="hero-copy">
-        <div className="eyebrow-pill animate-fade-in-up"><Sparkles className="w-3.5 h-3.5" /> Legal clarity, powered by AI</div>
+        <p className="micro-label animate-fade-in-up">Legal information and drafting</p>
         <h1 className="hero-title animate-fade-in-up delay-100">Understand your rights.<span>Act with confidence.</span></h1>
         <p className="hero-lede animate-fade-in-up delay-200">
           Describe your issue in everyday language. Explore possible legal provisions and prepare a draft for professional review.
@@ -59,7 +57,6 @@ const Hero = ({ onStart }) => (
           </div>
           <div className="case-ready"><CheckCircle2 className="w-5 h-5" /><div><strong>Draft ready to review</strong><span>Includes legal basis, demand, and response deadline</span></div></div>
         </div>
-        <div className="floating-trust"><ShieldCheck className="w-5 h-5" /><div><strong>Curated references</strong><span>Curated legal database</span></div></div>
       </div>
     </section>
 

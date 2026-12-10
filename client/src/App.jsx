@@ -50,7 +50,7 @@ function App() {
 
   const navLinks = [
     { to: "/solutions", label: "Solutions" },
-    { to: "/digital-rights", label: "IP & Gaming Advisor", isNew: true },
+    { to: "/digital-rights", label: "IP & Gaming Advisor" },
     { to: "/legal-database", label: "Legal Database" },
     { to: "/how-it-works", label: "How it Works" },
   ];
@@ -79,11 +79,6 @@ function App() {
                 className={`nav-item relative flex items-center gap-1.5 ${location.pathname === link.to ? 'nav-link-active' : ''}`}
               >
                 <span>{link.label}</span>
-                {link.isNew && (
-                  <span className="px-1.5 py-0.2 rounded-full text-[10px] font-ui font-bold bg-amber-200/90 text-amber-900 border border-amber-300">
-                    NEW
-                  </span>
-                )}
               </Link>
             ))}
             <Link
