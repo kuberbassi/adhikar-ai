@@ -3,7 +3,7 @@ import { MagnifyingGlass as Search, BookOpen, Scales as Scale, CaretDown as Chev
 import legalDatabaseSeed from '../data/legalDatabase';
 import axios from 'axios';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_URL = import.meta.env.VITE_API_URL || '';
 
 const LegalDatabasePage = () => {
     const [search, setSearch] = useState('');
@@ -58,7 +58,7 @@ const LegalDatabasePage = () => {
                 </div>
                 <h1 className="text-3xl md:text-5xl font-display font-bold text-[var(--color-ink)] mb-4">Indian Legal Database</h1>
                 <p className="text-[var(--color-ink-muted)] max-w-2xl mx-auto font-body">
-                    Comprehensive reference of {totalActs} major Indian acts and {totalSections}+ key sections covering
+                    Search summaries of {totalActs} Indian acts and {totalSections} sections covering
                     constitutional, criminal, civil, consumer, family, labour, property, cyber, environmental, and corporate law.
                 </p>
             </div>

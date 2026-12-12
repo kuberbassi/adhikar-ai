@@ -135,7 +135,7 @@ function App() {
       </nav>
 
       {/* Main Content */}
-      <main className="max-w-7xl mx-auto px-5 md:px-8">
+      <main className={`max-w-7xl mx-auto px-5 md:px-8 ${location.pathname === '/' ? 'home-main' : 'interior-main'}`}>
         <div className="route-content" key={location.pathname}><Routes>
           <Route path="/" element={<Hero onStart={() => navigate('/upload')} />} />
           <Route path="/upload" element={

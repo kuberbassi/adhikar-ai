@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { GameController as Gamepad2, FilmStrip as Film, MusicNote as Music, Code, Sparkle as Sparkles, ShieldWarning as ShieldAlert, CheckCircle as CheckCircle2, Warning as AlertTriangle, FileText, Copy, Check, Scales as Scale, BookOpen, PaperPlaneTilt as Send, ArrowRight, Lock, LockOpen as Unlock, Stack as Layers, Info, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
+import { GameController as Gamepad2, FilmStrip as Film, MusicNote as Music, Code, ShieldWarning as ShieldAlert, CheckCircle as CheckCircle2, Warning as AlertTriangle, FileText, Copy, Check, Scales as Scale, BookOpen, PaperPlaneTilt as Send, ArrowRight, Lock, LockOpen as Unlock, Stack as Layers, Info, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
 import axios from 'axios';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
@@ -177,12 +177,11 @@ const DigitalRightsAdvisorPage = () => {
         <div className="py-12 md:py-16 animate-fade-in-up">
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-10">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 text-[var(--color-accent-dark)] border border-amber-300/60 text-xs font-ui font-semibold mb-4 tracking-wide shadow-sm">
-                    <Sparkles className="w-3.5 h-3.5 text-[var(--color-accent)] animate-pulse" />
-                    NEW: AI INTELLECTUAL PROPERTY & DIGITAL MEDIA ADVISOR
+                <div className="editorial-kicker mb-4">
+                    Digital rights
                 </div>
                 <h1 className="text-3xl md:text-5xl font-display font-bold text-[var(--color-ink)] mb-4 leading-tight">
-                    Check Any Copyright, Game, or Digital Media Case
+                    Explore your digital rights
                 </h1>
                 <p className="text-[var(--color-ink-muted)] text-base md:text-lg font-body leading-relaxed">
                     Ask in plain words | Adhikar.ai suggests possible licensing issues and legal risks and can prepare a draft notice. Results can be wrong; consult a qualified professional before acting.
@@ -207,7 +206,7 @@ const DigitalRightsAdvisorPage = () => {
                         <div className="flex items-center gap-2">
                             <BookOpen className="w-4 h-4 text-[var(--color-accent)]" />
                             <h3 className="font-display font-bold text-sm text-[var(--color-ink)]">
-                                Digital Creator & Game Developer Legal Blueprint
+                                Licensing and fair dealing reference
                             </h3>
                         </div>
                         <span className="text-[11px] font-ui text-[var(--color-ink-muted)]">Citing Copyright Act 1957</span>
@@ -314,7 +313,7 @@ const DigitalRightsAdvisorPage = () => {
                 {/* Preset Chips */}
                 <div className="mt-8 pt-6 border-t border-[var(--color-border)]">
                     <div className="flex items-center gap-1.5 mb-3">
-                        <Sparkles className="w-3.5 h-3.5 text-[var(--color-accent)]" />
+                        <BookOpen className="w-3.5 h-3.5 text-[var(--color-accent)]" />
                         <span className="text-xs font-ui font-semibold text-[var(--color-ink-light)] uppercase tracking-wider">
                             Or Test Real-World Scenarios:
                         </span>

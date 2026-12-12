@@ -1,92 +1,19 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Scales as Scale, Shield, FileText, Lightning as Zap, Database, Brain, GameController as Gamepad2, ArrowRight } from '@phosphor-icons/react';
+import { ArrowRight, Scales, GameController, FileText, Books, Paperclip, FilePdf } from '@phosphor-icons/react';
 
-const SolutionsPage = () => (
-    <div className="py-16 animate-fade-in-up">
-        <div className="text-center mb-16">
-            <h1 className="text-3xl md:text-5xl font-display font-bold text-[var(--color-ink)] mb-4">Our Solutions</h1>
-            <p className="text-[var(--color-ink-muted)] max-w-2xl mx-auto font-body">
-                Adhikar.ai combines state-of-the-art AI with deep Indian legal expertise to democratize justice for every citizen, creator, and business.
-            </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {[
-                {
-                    icon: <Brain className="w-7 h-7 text-[var(--color-accent)]" />,
-                    title: "AI Case Analysis",
-                    desc: "Describe your issue in plain language. Our AI identifies legal violations, applicable acts, and specific sections within seconds.",
-                    link: "/upload",
-                    btnText: "Analyze a Case"
-                },
-                {
-                    icon: <Gamepad2 className="w-7 h-7 text-[var(--color-accent-dark)]" />,
-                    title: "IP, Gaming & Digital Rights Advisor",
-                    badge: "NEW",
-                    desc: "Assess copyright risks, game asset store terms, YouTube/streaming fair dealing, music sync licenses, and freelance IP theft with instant Cease & Desist notices.",
-                    link: "/digital-rights",
-                    btnText: "Check Digital Rights"
-                },
-                {
-                    icon: <FileText className="w-7 h-7 text-[var(--color-amber)]" />,
-                    title: "Legal Notice Drafting",
-                    desc: "Prepare an editable notice draft and have a qualified professional review it before use.",
-                    link: "/upload",
-                    btnText: "Draft Notice"
-                },
-                {
-                    icon: <Database className="w-7 h-7 text-[var(--color-blue)]" />,
-                    title: "Comprehensive Legal Database",
-                    desc: "Search curated summaries across constitutional law, copyright, consumer protection, and other areas. Verify provisions against authoritative sources.",
-                    link: "/legal-database",
-                    btnText: "Browse the Reference"
-                },
-                {
-                    icon: <Shield className="w-7 h-7 text-[var(--color-green)]" />,
-                    title: "Evidence Vault & Case Records",
-                    desc: "Add an evidence reference and include supported images when exporting a PDF. Server persistence depends on configuration.",
-                    link: "/upload",
-                    btnText: "Start a Claim"
-                },
-                {
-                    icon: <Zap className="w-7 h-7 text-[var(--color-accent-light)]" />,
-                    title: "Instant PDF Export & Filing",
-                    desc: "Download your legal notice as a professionally formatted PDF document, formatted for printing, registered post, or digital grievance submission.",
-                    link: "/upload",
-                    btnText: "Export Notice"
-                },
-            ].map((item, i) => (
-                <div key={i} className="paper-card p-7 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-                    <div>
-                        <div className="flex items-center justify-between mb-4">
-                            <div className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[var(--color-parchment)] border border-[var(--color-border)]">
-                                {item.icon}
-                            </div>
-                            {item.badge && (
-                                <span className="px-2 py-0.5 rounded-full text-[10px] font-ui font-bold bg-amber-200 text-amber-900 border border-amber-300">
-                                    {item.badge}
-                                </span>
-                            )}
-                        </div>
-                        <h3 className="text-lg font-display font-bold text-[var(--color-ink)] mb-2">{item.title}</h3>
-                        <p className="text-[var(--color-ink-muted)] text-sm leading-relaxed font-body mb-5">{item.desc}</p>
-                    </div>
-                    <Link
-                        to={item.link}
-                        className="inline-flex items-center gap-1.5 text-xs font-ui font-semibold text-[var(--color-accent)] hover:text-[var(--color-accent-dark)] transition-colors"
-                    >
-                        {item.btnText} <ArrowRight className="w-3.5 h-3.5" />
-                    </Link>
-                </div>
-            ))}
-        </div>
-
-        <div className="text-center mt-14 flex items-center justify-center gap-4 flex-wrap">
-            <Link to="/upload" className="btn-primary px-8 py-3 font-ui inline-block">Start Your Claim →</Link>
-            <Link to="/digital-rights" className="btn-quiet px-8 py-3 font-ui inline-block">Explore IP & Gaming Advisor</Link>
-        </div>
-    </div>
-);
-
-export default SolutionsPage;
+const tools = [
+  { icon: Scales, title: 'Understand an issue', desc: 'Describe what happened and explore possible legal issues and provisions. Results need independent review.', to: '/upload', action: 'Start an analysis' },
+  { icon: GameController, title: 'Explore digital rights', desc: 'Consider copyright, game assets, music licensing and creator contracts, and prepare a draft for review.', to: '/digital-rights', action: 'Explore digital rights' },
+  { icon: FileText, title: 'Draft a notice', desc: 'Prepare an editable legal notice and ask a qualified professional to check it before use.', to: '/upload', action: 'Start a draft' },
+  { icon: Books, title: 'Browse the law', desc: 'Search summaries across Indian laws and follow the provided links to authoritative sources.', to: '/legal-database', action: 'Browse the reference' },
+  { icon: Paperclip, title: 'Add evidence references', desc: 'Add a reference to supporting material and include supported images in your exported PDF. Server storage depends on configuration.', to: '/upload', action: 'Describe an issue' },
+  { icon: FilePdf, title: 'Export a PDF', desc: 'Review and edit a notice, then download a PDF in your browser.', to: '/upload', action: 'Prepare a notice' },
+];
+export default function SolutionsPage() {
+  return <div className="editorial-page">
+    <header className="editorial-heading"><p className="editorial-kicker">What you can do</p><h1>Tools for your next step.</h1><p>Explore legal information, prepare a draft and review your options with a qualified professional.</p></header>
+    <div className="editorial-list">{tools.map(({ icon: Icon, title, desc, to, action }, index) => <article className="editorial-item" key={title}><span className="editorial-index">{String(index + 1).padStart(2, '0')}</span><div className="editorial-item-content">{React.createElement(Icon, { size: 24, 'aria-hidden': true })}<h2>{title}</h2><p>{desc}</p><Link to={to}>{action}<ArrowRight size={16} /></Link></div></article>)}</div>
+    <div className="editorial-note"><strong>A starting point, not legal advice</strong><p>AI and rule-based suggestions can be wrong. Verify the facts and provisions before taking action.</p><Link to="/how-it-works">See how it works <ArrowRight size={16} /></Link></div>
+  </div>;
+}
