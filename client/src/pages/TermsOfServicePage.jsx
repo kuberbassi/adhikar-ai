@@ -1,5 +1,5 @@
 import React from 'react';
-import { Scale, AlertTriangle, FileText, ShieldCheck, Users, Ban, Gavel } from 'lucide-react';
+import { Scales as Scale, Warning as AlertTriangle, FileText, ShieldCheck, Users, Prohibit as Ban, Gavel } from '@phosphor-icons/react';
 
 const TermsOfServicePage = () => (
     <div className="py-16 animate-fade-in-up max-w-3xl mx-auto">

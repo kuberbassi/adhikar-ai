@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Cookie, Shield, ChevronDown, ChevronUp, X } from 'lucide-react';
+import { Cookie, Shield, CaretDown as ChevronDown, CaretUp as ChevronUp, X } from '@phosphor-icons/react';
 
 const PrivacyPreferences = () => {
     const [visible, setVisible] = useState(false);

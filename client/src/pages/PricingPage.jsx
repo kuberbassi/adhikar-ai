@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { CheckCircle, Scale } from 'lucide-react';
+import { CheckCircle, Scales as Scale } from '@phosphor-icons/react';
 
 const PricingPage = () => (
     <div className="py-16 animate-fade-in-up">

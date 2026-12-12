@@ -1,26 +1,5 @@
 import React, { useState } from 'react';
-import {
-    Gamepad2,
-    Film,
-    Music,
-    Code,
-    Sparkles,
-    ShieldAlert,
-    CheckCircle2,
-    AlertTriangle,
-    FileText,
-    Copy,
-    Check,
-    Scale,
-    BookOpen,
-    Send,
-    ArrowRight,
-    Lock,
-    Unlock,
-    Layers,
-    Info,
-    ExternalLink
-} from 'lucide-react';
+import { GameController as Gamepad2, FilmStrip as Film, MusicNote as Music, Code, Sparkle as Sparkles, ShieldWarning as ShieldAlert, CheckCircle as CheckCircle2, Warning as AlertTriangle, FileText, Copy, Check, Scales as Scale, BookOpen, PaperPlaneTilt as Send, ArrowRight, Lock, LockOpen as Unlock, Stack as Layers, Info, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
 import axios from 'axios';
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';

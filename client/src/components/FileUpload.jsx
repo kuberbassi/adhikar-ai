@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
-import { FileText, User, ArrowRight, ArrowLeft, Upload, CheckCircle, AlertCircle, Loader2 } from 'lucide-react';
+import { FileText, User, ArrowRight, ArrowLeft, UploadSimple as Upload, CheckCircle, WarningCircle as AlertCircle, SpinnerGap as Loader2 } from '@phosphor-icons/react';
 
 const API_URL = import.meta.env.VITE_API_URL || '';
 

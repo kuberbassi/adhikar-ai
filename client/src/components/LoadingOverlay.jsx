@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Scale, Search, FileText, CheckCircle, Shield } from 'lucide-react';
+import { Scales as Scale, MagnifyingGlass as Search, FileText, CheckCircle, Shield } from '@phosphor-icons/react';
 
 const steps = [
     { icon: <Search className="w-7 h-7" />, title: "Reading your complaint...", subtitle: "Understanding the facts" },

@@ -1,5 +1,5 @@
 import React from 'react';
-import { FileCheck, BookOpen, Send, Shield, Scale, Zap } from 'lucide-react';
+import { FileText as FileCheck, BookOpen, PaperPlaneTilt as Send, Shield, Scales as Scale, Lightning as Zap } from '@phosphor-icons/react';
 
 const HowItWorksPage = () => (
     <div className="py-16 animate-fade-in-up">

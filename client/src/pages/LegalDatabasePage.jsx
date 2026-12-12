@@ -1,5 +1,5 @@
 import React, { useState, useMemo, useEffect } from 'react';
-import { Search, BookOpen, Scale, ChevronDown, ExternalLink } from 'lucide-react';
+import { MagnifyingGlass as Search, BookOpen, Scales as Scale, CaretDown as ChevronDown, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
 import legalDatabaseSeed from '../data/legalDatabase';
 import axios from 'axios';
 

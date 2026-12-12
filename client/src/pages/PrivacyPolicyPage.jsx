@@ -1,5 +1,5 @@
 import React from 'react';
-import { Shield, Lock, Eye, Trash2, Server, Share2, Bell, Globe } from 'lucide-react';
+import { Shield, Lock, Eye, Trash as Trash2, HardDrives as Server, ShareNetwork as Share2, Bell, Globe } from '@phosphor-icons/react';
 
 const PrivacyPolicyPage = () => (
     <div className="py-16 animate-fade-in-up max-w-3xl mx-auto">

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Scale, Shield, FileText, Zap, Database, Brain, Gamepad2, ArrowRight } from 'lucide-react';
+import { Scales as Scale, Shield, FileText, Lightning as Zap, Database, Brain, GameController as Gamepad2, ArrowRight } from '@phosphor-icons/react';
 
 const SolutionsPage = () => (
     <div className="py-16 animate-fade-in-up">

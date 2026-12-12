@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
 import { jsPDF } from 'jspdf';
-import {
-  Scale, AlertTriangle, CheckCircle, Download, Mail, Edit3,
-  ArrowLeft, Shield, BookOpen, Paperclip, Copy, ExternalLink, Info, FileText
-} from 'lucide-react';
+import { Scales as Scale, Warning as AlertTriangle, CheckCircle, DownloadSimple as Download, EnvelopeSimple as Mail, PencilSimple as Edit3, ArrowLeft, Shield, BookOpen, Paperclip, Copy, ArrowSquareOut as ExternalLink, Info, FileText } from '@phosphor-icons/react';
 
 const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, onBack }) => {
   const [editMode, setEditMode] = useState(false);
