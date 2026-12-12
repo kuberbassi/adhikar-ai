@@ -1144,3 +1144,15 @@ body, .font-ui, .font-body { font-family: 'DM Sans', sans-serif; }
 :focus-visible { outline: 3px solid #5e8c73; outline-offset: 3px; }
 .route-content { animation-duration: .38s; }
 @media (prefers-reduced-motion: reduce) { .route-content { animation: none; } }
+
+.privacy-settings-link { display: block; margin: 0 auto 20px; padding: 8px 12px; color: var(--color-ink-light); font: 500 .8rem 'DM Sans', sans-serif; text-decoration: underline; text-underline-offset: 3px; }
+.privacy-notice { position: fixed; z-index: 100; right: 24px; bottom: 24px; width: min(430px, calc(100vw - 32px)); padding: 24px; background: #fbfaf4; color: var(--color-ink); border: 1px solid var(--color-border); border-radius: 12px; box-shadow: 0 16px 48px #182d2526; font: 400 .875rem/1.6 'DM Sans', sans-serif; }
+.privacy-notice-heading { display: flex; align-items: center; gap: 10px; color: var(--color-accent-dark); }
+.privacy-notice-heading h2 { margin: 0; font: 400 1.5rem/1.2 'DM Serif Display', serif; }
+.privacy-notice p { margin: 12px 0; color: var(--color-ink-light); }
+.privacy-notice a { color: var(--color-accent-dark); text-decoration: underline; text-underline-offset: 3px; }
+.privacy-notice-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.privacy-notice-actions button { min-height: 44px; padding: 10px 16px; border-radius: 7px; font-weight: 600; cursor: pointer; }
+.privacy-allow { background: var(--color-accent-dark); color: #fff; border: 1px solid var(--color-accent-dark); }
+.privacy-decline { background: transparent; color: var(--color-ink); border: 1px solid var(--color-border); }
+@media (max-width: 640px) { .privacy-notice { right: 16px; bottom: 16px; padding: 20px; } .privacy-notice-actions button { flex: 1 1 140px; } }

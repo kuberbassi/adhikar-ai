@@ -6,6 +6,8 @@ import FileUpload from './components/FileUpload';
 import Dashboard from './components/Dashboard';
 import LoadingOverlay from './components/LoadingOverlay';
 import PrivacyPreferences from './components/PrivacyPreferences';
+import { readAnalyticsPreference } from './components/privacyPreferenceStorage';
+import { Analytics } from '@vercel/analytics/react';
 import SolutionsPage from './pages/SolutionsPage';
 
 import LegalDatabasePage from './pages/LegalDatabasePage';
@@ -16,6 +18,7 @@ import TermsOfServicePage from './pages/TermsOfServicePage';
 import { ArrowRight, Scales as Scale, List as Menu, X } from '@phosphor-icons/react';
 
 function App() {
+  const [analyticsEnabled, setAnalyticsEnabled] = useState(() => readAnalyticsPreference() === 'allow');
   const [analysis, setAnalysis] = useState(null);
   const [caseDetails, setCaseDetails] = useState("");
   const [caseId, setCaseId] = useState(null);
@@ -242,7 +245,9 @@ function App() {
           </div>
         </div>
       </footer>
-      <PrivacyPreferences />
+      <button type="button" className="privacy-settings-link" onClick={() => window.dispatchEvent(new Event('adhikar:privacy-settings'))}>Privacy choices</button>
+      <PrivacyPreferences onPreferenceChange={setAnalyticsEnabled} />
+      {analyticsEnabled && <Analytics />}
     </div>
   );
 }

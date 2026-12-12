@@ -4,14 +4,14 @@ import { Shield, Lock, Eye, Trash as Trash2, HardDrives as Server, ShareNetwork 
 const PrivacyPolicyPage = () => (
     <div className="py-16 animate-fade-in-up max-w-3xl mx-auto">
         <h1 className="text-3xl md:text-4xl font-display font-bold text-[var(--color-ink)] mb-2">Privacy Policy</h1>
-        <p className="text-sm text-[var(--color-ink-faint)] font-ui mb-10">Last updated: 17 February 2026</p>
+        <p className="text-sm text-[var(--color-ink-faint)] font-ui mb-10">Last updated: 12 December 2026</p>
 
         <div className="space-y-8 font-body text-[var(--color-ink-light)] leading-relaxed text-sm">
             <section>
                 <h2 className="text-xl font-display font-bold text-[var(--color-ink)] mb-3 flex items-center gap-2">
                     <Shield className="w-5 h-5 text-[var(--color-accent)]" /> Overview
                 </h2>
-                <p>Adhikar.ai ("the Service") is committed to protecting the privacy of our users. This Privacy Policy explains how we collect, use, store, and safeguard your personal information when you use our AI-powered legal assistance service. By using the Service, you consent to the data practices described in this policy.</p>
+                <p>Adhikar.ai ("the Service") is committed to protecting the privacy of our users. This Privacy Policy explains how we collect, use, store, and safeguard your personal information when you use our AI-powered legal assistance service. This notice describes those practices and your choices.</p>
             </section>
 
             <section>
@@ -43,7 +43,7 @@ const PrivacyPolicyPage = () => (
                     <li><strong>Case Analysis:</strong> When Groq is configured and used, complaint details are sent to Groq for analysis; drafting requests can include the personal details needed for the draft. If Groq is unavailable, the server uses predefined rules or a template.</li>
                     <li><strong>Draft Generation:</strong> Your personal details (name, address, phone, email) are included in the AI prompt to generate personalised legal notice drafts.</li>
                     <li><strong>Case Records:</strong> If Firebase is configured, the server may store case descriptions and analyses, draft text, and provided name, email and phone details.</li>
-                    <li><strong>Service Improvement:</strong> Anonymised, aggregated data may be used to improve AI accuracy and service quality. We do <strong>not</strong> use your personal case details for AI model training.</li>
+                    <li><strong>Service Improvement:</strong> If enabled, aggregate visit analytics help us understand site usage. Provider processing is governed by their applicable terms.</li>
                     <li><strong>We do NOT sell, rent, or trade</strong> your personal data to any third party for marketing purposes.</li>
                 </ul>
             </section>
@@ -52,7 +52,7 @@ const PrivacyPolicyPage = () => (
                 <h2 className="text-xl font-display font-bold text-[var(--color-ink)] mb-3 flex items-center gap-2">
                     <Share2 className="w-5 h-5 text-[var(--color-accent)]" /> Third-Party Data Sharing
                 </h2>
-                <p className="mb-3">Your data is shared with the following third-party services solely to provide the Service's functionality:</p>
+                <p className="mb-3">Depending on your use and configuration, the following providers may receive information:</p>
                 <div className="space-y-3">
                     <div className="paper-card p-4">
                         <p><strong>Groq Inc.</strong> | Your case description and personal details are sent to Groq's servers for AI processing. Provider retention and processing are subject to the applicable Groq terms and settings.</p>
@@ -61,7 +61,7 @@ const PrivacyPolicyPage = () => (
                         <p><strong>Google Firebase Realtime Database</strong> | If configured, Firebase may store case descriptions, analysis, draft content and provided contact details.</p>
                     </div>
                     <div className="paper-card p-4">
-                        <p><strong>Vercel</strong> | Application hosting. Vercel may collect standard web server logs (IP addresses, request timestamps).</p>
+                        <p><strong>Vercel</strong> | Hosting and, if you allow it, cookie-free Web Analytics. Vercel may process request information including IP address, device information, page URL and referrer; see its privacy documentation for details.</p>
                     </div>
                 </div>
             </section>
@@ -88,7 +88,7 @@ const PrivacyPolicyPage = () => (
                 <ul className="list-disc list-inside space-y-2 ml-2">
                     <li><strong>Case Records:</strong> Retained for as long as needed for legal purposes or until you request deletion.</li>
                     <li><strong>AI Processing:</strong> Provider retention depends on the applicable Groq terms and deployment settings.</li>
-                    <li><strong>Right to Deletion:</strong> You may request complete deletion of all your case data at any time by emailing <a href="mailto:privacy@adhikar.ai" className="text-[var(--color-accent)] hover:underline">privacy@adhikar.ai</a>. We will process deletion requests within 30 days.</li>
+                    <li><strong>Right to Deletion:</strong> You may request complete deletion of all your case data at any time by emailing <a href="mailto:me@kuberbassi.com" className="text-[var(--color-accent)] hover:underline">me@kuberbassi.com</a>. We will process deletion requests within 30 days.</li>
                 </ul>
             </section>
 
@@ -104,14 +104,14 @@ const PrivacyPolicyPage = () => (
                     <li><strong>Withdraw consent</strong> for data processing at any time.</li>
                     <li><strong>Grievance redressal</strong> | raise a complaint if you believe your data has been mishandled.</li>
                 </ul>
-                <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:privacy@adhikar.ai" className="text-[var(--color-accent)] hover:underline">privacy@adhikar.ai</a>.</p>
+                <p className="mt-3">To exercise any of these rights, contact us at <a href="mailto:me@kuberbassi.com" className="text-[var(--color-accent)] hover:underline">me@kuberbassi.com</a>.</p>
             </section>
 
             <section>
                 <h2 className="text-xl font-display font-bold text-[var(--color-ink)] mb-3 flex items-center gap-2">
                     <Globe className="w-5 h-5 text-[var(--color-accent)]" /> Cookies & Tracking
                 </h2>
-                <p>Adhikar.ai does not use cookies for advertising or tracking purposes. We may use essential cookies or local storage to maintain your session state during a case analysis workflow. No third-party advertising trackers are present on this site.</p>
+                <p>The current application does not set a cookie for case analysis. Your analytics choice is stored in localStorage on this device; earlier versions may also have stored a consent preference. Case form state is kept in memory while the page is open. If you allow analytics, Vercel Web Analytics measures visits without cookies. You can change your choice using Privacy choices at the bottom of the site. Hosting providers may also process request logs. Browser settings can clear local storage.</p>
             </section>
 
             <section>
@@ -121,7 +121,7 @@ const PrivacyPolicyPage = () => (
 
             <div className="paper-card-warm p-5">
                 <p className="text-xs text-[var(--color-ink-faint)] font-ui">
-                    ⚖ This Privacy Policy is governed by the laws of the Republic of India, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023. For questions, concerns, or data deletion requests, contact us at <a href="mailto:privacy@adhikar.ai" className="text-[var(--color-accent)] hover:underline">privacy@adhikar.ai</a>.
+                    ⚖ This Privacy Policy is governed by the laws of the Republic of India, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023. For questions, concerns, or data deletion requests, contact us at <a href="mailto:me@kuberbassi.com" className="text-[var(--color-accent)] hover:underline">me@kuberbassi.com</a>.
                 </p>
             </div>
         </div>
