@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import Lenis from 'lenis';
 import { Routes, Route, Link, useNavigate, useLocation } from 'react-router-dom';
 import Hero from './components/Hero';
 import FileUpload from './components/FileUpload';
@@ -27,6 +28,12 @@ function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0);
+  }, [location.pathname]);
+
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || ['/upload', '/dashboard'].includes(location.pathname)) return;
+    const lenis = new Lenis({ autoRaf: true, duration: 0.85, smoothWheel: true });
+    return () => lenis.destroy();
   }, [location.pathname]);
 
   const handleAnalysisComplete = (data, details, uDetails, evidence) => {
@@ -64,7 +71,7 @@ function App() {
       <nav className="navbar-glass sticky top-0 z-50" aria-label="Primary navigation">
         <div className="max-w-7xl mx-auto px-5 md:px-8 py-3.5 flex items-center justify-between">
           <button className="brand-mark" onClick={goHome} aria-label="Adhikar.ai home">
-            <span className="brand-icon"><Scale className="w-5 h-5" /></span>
+            <span className="brand-icon"><img src="/favicon.svg" alt="" /></span>
             <span className="text-xl font-display font-bold text-[var(--color-ink)]">
               Adhikar<span className="text-[var(--color-accent)]">.ai</span>
             </span>
@@ -126,7 +133,7 @@ function App() {
 
       {/* Main Content */}
       <main className="max-w-7xl mx-auto px-5 md:px-8">
-        <Routes>
+        <div className="route-content" key={location.pathname}><Routes>
           <Route path="/" element={<Hero onStart={() => navigate('/upload')} />} />
           <Route path="/upload" element={
             <div className="py-12 md:py-20">
@@ -175,7 +182,7 @@ function App() {
               </Link>
             </div>
           } />
-        </Routes>
+        </Routes></div>
       </main>
 
       {/* Footer */}
