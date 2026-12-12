@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { GameController as Gamepad2, FilmStrip as Film, MusicNote as Music, Code, ShieldWarning as ShieldAlert, CheckCircle as CheckCircle2, Warning as AlertTriangle, FileText, Copy, Check, Scales as Scale, BookOpen, PaperPlaneTilt as Send, ArrowRight, Lock, LockOpen as Unlock, Stack as Layers, Info, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
 import axios from 'axios';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000';
+const API_URL = import.meta.env.VITE_API_URL || '';
 
 const PRESET_SCENARIOS = [
     {
@@ -57,10 +57,10 @@ const PRESET_SCENARIOS = [
 
 const DOMAINS = [
     { id: 'all', label: 'All Domains' },
-    { id: 'games', label: '🎮 Video Games', icon: Gamepad2 },
-    { id: 'streaming', label: '🎬 YouTube & Media', icon: Film },
-    { id: 'freelance', label: '🎨 Freelance & IP', icon: Scale },
-    { id: 'software', label: '💻 Software & Code', icon: Code },
+    { id: 'games', label: 'Video Games', icon: Gamepad2 },
+    { id: 'streaming', label: 'YouTube & Media', icon: Film },
+    { id: 'freelance', label: 'Freelance & IP', icon: Scale },
+    { id: 'software', label: 'Software & Code', icon: Code },
 ];
 
 const CHEAT_SHEET_DATA = [
@@ -194,7 +194,7 @@ const DigitalRightsAdvisorPage = () => {
                         className="inline-flex items-center gap-1.5 text-xs font-ui font-medium text-[var(--color-accent)] hover:text-[var(--color-accent-dark)] transition-colors underline underline-offset-4"
                     >
                         <BookOpen className="w-3.5 h-3.5" />
-                        {showCheatSheet ? 'Hide Licensing Cheat Sheet' : 'Quick Reference: Licensing & Fair Dealing Matrix'}
+                        {showCheatSheet ? 'Hide Licensing Cheat Sheet' : 'Licensing reference'}
                     </button>
                 </div>
             </div>
@@ -230,7 +230,7 @@ const DigitalRightsAdvisorPage = () => {
                 {/* Domain Selector */}
                 <div className="mb-5">
                     <label className="block text-xs font-ui font-semibold text-[var(--color-ink-light)] uppercase tracking-wider mb-2.5">
-                        Select Scenario Category:
+                        Choose a topic
                     </label>
                     <div className="flex flex-wrap gap-2">
                         {DOMAINS.map(d => (
@@ -243,7 +243,7 @@ const DigitalRightsAdvisorPage = () => {
                                         : 'bg-[var(--color-surface-warm)] text-[var(--color-ink-light)] hover:bg-[var(--color-border-light)] border border-[var(--color-border)]'
                                 }`}
                             >
-                                {d.label}
+                                {d.icon && React.createElement(d.icon, { size: 16, 'aria-hidden': true })}{d.label}
                             </button>
                         ))}
                     </div>
@@ -253,7 +253,7 @@ const DigitalRightsAdvisorPage = () => {
                 <div className="mb-4">
                     <div className="flex items-center justify-between mb-2">
                         <label className="block text-xs font-ui font-semibold text-[var(--color-ink-light)] uppercase tracking-wider">
-                            Describe Your Case or Scenario in Plain Language:
+                            Describe your question
                         </label>
                         <span className="text-[11px] font-ui text-[var(--color-ink-faint)]">
                             {query.length} characters
@@ -315,7 +315,7 @@ const DigitalRightsAdvisorPage = () => {
                     <div className="flex items-center gap-1.5 mb-3">
                         <BookOpen className="w-3.5 h-3.5 text-[var(--color-accent)]" />
                         <span className="text-xs font-ui font-semibold text-[var(--color-ink-light)] uppercase tracking-wider">
-                            Or Test Real-World Scenarios:
+                            Examples
                         </span>
                     </div>
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5">
@@ -358,10 +358,10 @@ const DigitalRightsAdvisorPage = () => {
                                 <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-[var(--color-border-light)]">
                                     <div>
                                         <span className="text-xs font-ui font-semibold text-[var(--color-accent)] uppercase tracking-wider block mb-1">
-                                            Legal Assessment & Verdict
+                                            Analysis
                                         </span>
                                         <h2 className="text-xl md:text-2xl font-display font-bold text-[var(--color-ink)]">
-                                            Executive Legal Verdict
+                                            Assessment
                                         </h2>
                                     </div>
                                     <div className="flex items-center gap-3">

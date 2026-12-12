@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { jsPDF } from 'jspdf';
-import { Scales as Scale, Warning as AlertTriangle, CheckCircle, DownloadSimple as Download, EnvelopeSimple as Mail, PencilSimple as Edit3, ArrowLeft, Shield, BookOpen, Paperclip, Copy, ArrowSquareOut as ExternalLink, Info, FileText } from '@phosphor-icons/react';
+import { Scales as Scale, Warning as AlertTriangle, CheckCircle, DownloadSimple as Download, EnvelopeSimple as Mail, PencilSimple as Edit3, Check, ArrowLeft, Shield, BookOpen, Paperclip, Copy, ArrowSquareOut as ExternalLink, Info, FileText } from '@phosphor-icons/react';
 
 const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, onBack }) => {
   const [editMode, setEditMode] = useState(false);
@@ -597,7 +597,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
               {/* Evidentiary value note */}
               <div className="mt-3 p-3 rounded-lg border border-[rgba(139,105,20,0.12)] bg-[rgba(139,105,20,0.04)] text-xs text-[var(--color-ink-muted)] font-ui leading-relaxed">
                 <p className="font-semibold text-[var(--color-accent)] mb-1">⚖ Evidentiary Value</p>
-                This document is timestamped and stored securely as supporting evidence for Case {caseId || ' - '}.
+                Evidence references are included with this case when configured. Storage depends on the server configuration.
                 Photographs, screenshots, receipts, and contracts strengthen your legal notice by providing proof of the disputed transaction or incident.
                 Keep original copies safe for court proceedings.
               </div>
@@ -617,12 +617,13 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
                 <button onClick={handleCopy} className="p-2 rounded-lg hover:bg-[var(--color-parchment)] transition-colors text-[var(--color-ink-muted)]" title="Copy">
                   {copied ? <CheckCircle className="w-4 h-4 text-[var(--color-green)]" /> : <Copy className="w-4 h-4" />}
                 </button>
-                <button onClick={() => setEditMode(!editMode)} className={`p-2 rounded-lg hover:bg-[var(--color-parchment)] transition-colors ${editMode ? 'text-[var(--color-accent)]' : 'text-[var(--color-ink-muted)]'}`} title="Edit">
-                  <Edit3 className="w-4 h-4" />
+                <button onClick={() => setEditMode(!editMode)} className={`p-2 rounded-lg hover:bg-[var(--color-parchment)] transition-colors ${editMode ? 'text-[var(--color-accent)]' : 'text-[var(--color-ink-muted)]'}`} title={editMode ? 'Done editing' : 'Edit notice'} aria-label={editMode ? 'Done editing' : 'Edit notice'} aria-pressed={editMode}>
+                  {editMode ? <Check className="w-4 h-4" /> : <Edit3 className="w-4 h-4" />}
                 </button>
               </div>
             </div>
 
+            <p className="notice-preview-note">{editMode ? 'Editing notice text' : 'Text preview. The downloaded PDF adds page formatting and may paginate differently.'}</p>
             {loadingDraft ? (
               <div className="p-16 text-center">
                 <div className="inline-flex items-center gap-3 text-[var(--color-ink-muted)] font-ui text-sm">
@@ -638,7 +639,7 @@ const Dashboard = ({ analysis, caseDetails, caseId, userDetails, evidenceFile, o
                   className="legal-document-editor min-h-[600px] outline-none resize-y border-none rounded-none"
                 />
               ) : (
-                <div className="legal-document-editor min-h-[600px] notebook-lines">
+                <div className="legal-document-editor notice-preview min-h-[600px]">
                   {draftContent}
                 </div>
               )

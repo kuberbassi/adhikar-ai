@@ -1,4 +1,4 @@
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { useState, useMemo, useEffect, useRef } from 'react';
 import { MagnifyingGlass as Search, BookOpen, Scales as Scale, CaretDown as ChevronDown, ArrowSquareOut as ExternalLink } from '@phosphor-icons/react';
 import legalDatabaseSeed from '../data/legalDatabase';
 import axios from 'axios';
@@ -9,6 +9,7 @@ const LegalDatabasePage = () => {
     const [search, setSearch] = useState('');
     const [selectedCategory, setSelectedCategory] = useState('All');
     const [laws, setLaws] = useState(legalDatabaseSeed);
+    const categoryMenu = useRef(null);
 
     // Fetch laws from API on mount (fallback to seed data)
     useEffect(() => {
@@ -78,19 +79,12 @@ const LegalDatabasePage = () => {
                             className="input-warm !pl-11 w-full"
                         />
                     </div>
-                    <div className="relative md:w-56 flex-shrink-0">
-                        <div className="absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none z-10">
-                            <ChevronDown className="w-4 h-4 text-[var(--color-ink-faint)]" />
+                    <details className="category-menu md:w-56 flex-shrink-0" ref={categoryMenu} onKeyDown={e => { if (e.key === 'Escape') { categoryMenu.current.open = false; categoryMenu.current.querySelector('summary')?.focus(); } }} onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) e.currentTarget.open = false; }}>
+                        <summary aria-label={`Category: ${selectedCategory === 'All' ? 'All categories' : selectedCategory}`}><span>{selectedCategory === 'All' ? 'All categories' : selectedCategory}</span><ChevronDown size={18} aria-hidden="true" /></summary>
+                        <div className="category-options" role="group" aria-label="Filter by category">
+                            {['All', ...categories].map(category => <label key={category} className={category === selectedCategory ? 'selected' : ''}><input type="radio" name="law-category" value={category} checked={selectedCategory === category} onChange={() => { setSelectedCategory(category); categoryMenu.current.open = false; categoryMenu.current.querySelector('summary')?.focus(); }} /><span>{category === 'All' ? 'All categories' : category}</span></label>)}
                         </div>
-                        <select
-                            value={selectedCategory}
-                            onChange={e => setSelectedCategory(e.target.value)}
-                            className="input-warm !pl-11 w-full appearance-none cursor-pointer"
-                        >
-                            <option value="All">All Categories</option>
-                            {categories.map(c => <option key={c} value={c}>{c}</option>)}
-                        </select>
-                    </div>
+                    </details>
                 </div>
                 <p className="text-center text-xs text-[var(--color-ink-faint)] font-ui mt-3">
                     Showing {filtered.length} acts · {filteredSections} sections

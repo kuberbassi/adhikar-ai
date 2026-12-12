@@ -208,7 +208,7 @@ function App() {
               <h4 className="text-[var(--color-ink)] font-ui font-semibold mb-4 text-sm">Product</h4>
               <ul className="space-y-2.5 text-sm text-[var(--color-ink-muted)] font-ui">
                 <li><Link to="/solutions" className="hover:text-[var(--color-ink)] transition-colors">Solutions</Link></li>
-                <li><Link to="/digital-rights" className="hover:text-[var(--color-ink)] transition-colors flex items-center gap-1.5"><span>Digital rights</span><span className="text-[9px] px-1.5 py-0.2 rounded bg-amber-200 text-amber-900 font-bold">NEW</span></Link></li>
+                <li><Link to="/digital-rights" className="hover:text-[var(--color-ink)] transition-colors flex items-center gap-1.5"><span>Digital rights</span></Link></li>
                 <li><Link to="/how-it-works" className="hover:text-[var(--color-ink)] transition-colors">How it works</Link></li>
                 <li><Link to="/upload" className="hover:text-[var(--color-ink)] transition-colors">Start a Claim</Link></li>
               </ul>
@@ -231,6 +231,7 @@ function App() {
               <ul className="space-y-2.5 text-sm text-[var(--color-ink-muted)] font-ui">
                 <li><Link to="/privacy" className="hover:text-[var(--color-ink)] transition-colors">Privacy Policy</Link></li>
                 <li><Link to="/terms" className="hover:text-[var(--color-ink)] transition-colors">Terms of Service</Link></li>
+                <li><button type="button" className="footer-privacy-link" onClick={() => window.dispatchEvent(new Event('adhikar:privacy-settings'))}>Privacy choices</button></li>
               </ul>
             </div>
           </div>
@@ -245,7 +246,6 @@ function App() {
           </div>
         </div>
       </footer>
-      <button type="button" className="privacy-settings-link" onClick={() => window.dispatchEvent(new Event('adhikar:privacy-settings'))}>Privacy choices</button>
       <PrivacyPreferences onPreferenceChange={setAnalyticsEnabled} />
       {analyticsEnabled && <Analytics />}
     </div>
