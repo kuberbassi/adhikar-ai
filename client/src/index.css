@@ -1204,3 +1204,25 @@ body, .font-ui, .font-body { font-family: 'DM Sans', sans-serif; }
 .notice-preview-note { margin: 0; padding: 12px 24px; color: var(--color-ink-light); background: #eef1eb; font: 400 .75rem/1.5 'DM Sans', sans-serif; }
 .legal-document-editor, .notice-preview { background: #fff; color: #222; border: 1px solid #d8ded6; border-radius: 0; box-shadow: none; font-family: 'Times New Roman', Times, serif; font-weight: 400; font-size: 15px; line-height: 1.65; text-align: left; padding: clamp(24px, 5vw, 52px); white-space: pre-wrap; overflow-wrap: anywhere; }
 @media (max-width: 640px) { .category-options { max-height: 220px; } .notice-preview-note { padding: 12px 16px; } }
+
+
+/* Consistent spacing for the advisor and readable document previews. */
+.advisor-submit { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 20px; border-top: 1px solid var(--color-border-light); }
+.advisor-submit > span { max-width: 30rem; line-height: 1.6; }
+.advisor-submit > button { flex-shrink: 0; }
+.license-card { min-width: 0; display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: 20px; border: 1px solid var(--color-border-light); border-radius: 10px; background: var(--color-surface-warm); overflow-wrap: anywhere; }
+.license-card-heading { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.license-card-heading > span:first-child { flex: 1 1 190px; line-height: 1.35; }
+.license-card-heading > span:last-child { flex: 0 1 auto; max-width: 100%; }
+.license-card-meta { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px 16px; padding-top: 14px; border-top: 1px solid var(--color-border); color: var(--color-ink-muted); font: 400 .75rem/1.5 'DM Sans', sans-serif; }
+.license-card-meta span { min-width: 0; }
+.advisor-notice-preview { max-height: 34rem; overflow: auto; padding: clamp(24px, 4vw, 48px); border: 1px solid var(--color-border); background: #fff; color: #222; font: 400 15px/1.7 Georgia, serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+.interior-main, .route-content { min-width: 0; }
+@media (max-width: 640px) {
+  .advisor-submit { align-items: stretch; flex-direction: column; }
+  .advisor-submit > button { width: 100%; }
+  .license-card { padding: 18px; }
+  .license-card-meta { grid-template-columns: 1fr; gap: 8px; }
+  .advisor-notice-preview { padding: 22px; font-size: 14px; }
+  .digital-rights-page { padding-top: 40px; }
+}

@@ -174,7 +174,7 @@ const DigitalRightsAdvisorPage = () => {
     };
 
     return (
-        <div className="py-12 md:py-16 animate-fade-in-up">
+        <div className="digital-rights-page py-12 md:py-16 animate-fade-in-up">
             {/* Header */}
             <div className="text-center max-w-3xl mx-auto mb-10">
                 <div className="editorial-kicker mb-4">
@@ -280,7 +280,7 @@ const DigitalRightsAdvisorPage = () => {
                 </div>
 
                 {/* Submit Action */}
-                <div className="flex flex-col sm:flex-row items-center justify-between gap-3 pt-2 border-t border-[var(--color-border-light)]">
+                <div className="advisor-submit">
                     <span className="text-xs text-[var(--color-ink-muted)] font-ui">
                         ⚖ AI or rule-based information for review with a qualified professional.
                     </span>
@@ -445,9 +445,9 @@ const DigitalRightsAdvisorPage = () => {
 
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                 {result.licensesRequired.map((lic, idx) => (
-                                    <div key={idx} className="p-4 rounded-xl bg-[var(--color-surface-warm)] border border-[var(--color-border-light)] flex flex-col justify-between">
+                                    <div key={idx} className="license-card">
                                         <div>
-                                            <div className="flex items-center justify-between gap-2 mb-2">
+                                            <div className="license-card-heading">
                                                 <span className="font-display font-bold text-sm text-[var(--color-ink)]">{lic.name}</span>
                                                 <span className="px-2 py-0.5 rounded text-[10px] font-ui font-semibold bg-stone-100 text-stone-700 border border-stone-200">{lic.type}</span>
                                             </div>
@@ -455,7 +455,7 @@ const DigitalRightsAdvisorPage = () => {
                                                 <strong>How to obtain:</strong> {lic.howToObtain}
                                             </p>
                                         </div>
-                                        <div className="pt-2 border-t border-[var(--color-border-light)] flex items-center justify-between text-[11px] font-ui text-[var(--color-ink-faint)]">
+                                        <div className="license-card-meta">
                                             <span>Complexity: <strong>{lic.estimatedComplexity}</strong></span>
                                             <span>Cost: <strong>{lic.typicalCost}</strong></span>
                                         </div>
@@ -518,7 +518,7 @@ const DigitalRightsAdvisorPage = () => {
                                         Customized Legal Document Draft
                                     </span>
                                     <h3 className="text-lg font-display font-bold text-[var(--color-ink)]">
-                                        Ready-to-Send Legal Notice / Cease & Desist
+                                        Legal notice draft
                                     </h3>
                                 </div>
                                 <button
@@ -529,7 +529,7 @@ const DigitalRightsAdvisorPage = () => {
                                     {copiedNotice ? 'Copied to Clipboard!' : 'Copy Notice Text'}
                                 </button>
                             </div>
-                            <div className="p-4 rounded-xl bg-stone-900 text-stone-100 font-mono text-xs overflow-x-auto leading-relaxed max-h-96 whitespace-pre-wrap select-all">
+                            <div className="advisor-notice-preview">
                                 {result.noticeTemplate}
                             </div>
                             <p className="text-[11px] text-[var(--color-ink-faint)] font-ui mt-3">
