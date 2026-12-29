@@ -1,0 +1,22 @@
+# Adhikar AI
+
+> Adhikar AI is an open-source, AI-powered platform by Kuber Bassi designed to simplify legal and government information for everyday users in India.
+
+## Official Links
+- Website: https://adhikar.ai.kuberbassi.com/
+- Full LLM Summary: https://adhikar.ai.kuberbassi.com/llms-full.txt
+- GitHub Repository: https://github.com/kuberbassi/adhikar-ai
+- Creator Website: https://kuberbassi.com
+
+## Key Pages
+- Home: https://adhikar.ai.kuberbassi.com/
+- Solutions: https://adhikar.ai.kuberbassi.com/solutions
+- Digital Media, Gaming & IP Rights Advisor: https://adhikar.ai.kuberbassi.com/digital-rights
+- How It Works: https://adhikar.ai.kuberbassi.com/how-it-works
+- Legal Database: https://adhikar.ai.kuberbassi.com/legal-database
+- Privacy Policy: https://adhikar.ai.kuberbassi.com/privacy
+- Terms of Service: https://adhikar.ai.kuberbassi.com/terms
+
+## About the Creator
+Built by **Kuber Bassi** (New Delhi, India) · [kuberbassi.com](https://kuberbassi.com) · [me@kuberbassi.com](mailto:me@kuberbassi.com).
+- License: AGPL-3.0-only

@@ -1,0 +1,29 @@
+# Adhikar AI — Full Overview
+
+Canonical website: https://adhikar.ai.kuberbassi.com/
+Source repository: https://github.com/kuberbassi/adhikar-ai
+License: AGPL-3.0-only
+
+## Purpose
+
+Adhikar AI simplifies complex legal and government information into plain, accessible explanations so users can understand their rights, documents, and procedures more easily.
+
+## Important Disclaimer
+
+Adhikar AI provides informational assistance only and does not constitute formal legal advice or replace a qualified lawyer.
+
+## Public Sections
+
+- `/` — Platform overview
+- `/solutions` — Core legal & civic simplification solutions
+- `/digital-rights` — Digital media, gaming, and IP rights advisor
+- `/how-it-works` — Workflow overview
+- `/legal-database` — Reference legal database
+- `/privacy` and `/terms` — Privacy policy and terms
+
+## About the Creator
+
+Built by **Kuber Bassi**, an independent software engineer and music producer based in New Delhi, India.
+- Portfolio: https://kuberbassi.com
+- GitHub: https://github.com/kuberbassi
+- Email: me@kuberbassi.com

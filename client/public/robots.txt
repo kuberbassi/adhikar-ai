@@ -12,3 +12,4 @@ Disallow: /dashboard
 Disallow: /api/
 
 Sitemap: https://adhikar.ai.kuberbassi.com/sitemap.xml
+# LLM-friendly documentation: https://adhikar.ai.kuberbassi.com/llms.txt
